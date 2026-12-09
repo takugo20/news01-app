@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T03:30:51.941Z",
+  "updatedAt": "2026-12-09T20:18:00.986Z",
   "generatedBy": "GitHub Actions",
   "feeds": [
     {
@@ -36,22 +36,328 @@
   "errors": [],
   "items": [
     {
-      "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6605566?source=rss-丸源ラーメン フードコート狙う訳",
-      "title": "丸源ラーメン フードコート狙う訳",
-      "source": "Yahoo!ニュース 経済",
-      "category": "経済",
-      "publishedAt": "2026-12-09T03:17:00.000Z",
+      "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6605649?source=rss-アレフが資産隠しか 元幹部が証言",
+      "title": "アレフが資産隠しか 元幹部が証言",
+      "source": "Yahoo!ニュース 国内",
+      "category": "国内",
+      "publishedAt": "2026-12-09T14:51:50.000Z",
       "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605566?source=rss"
+      "url": "https://news.yahoo.co.jp/pickup/6605649?source=rss"
     },
     {
-      "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6605574?source=rss-NHK 訪問の中止も含め効率性検証",
-      "title": "NHK 訪問の中止も含め効率性検証",
+      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6605646?source=rss-≠ME新体制14人を披露 展望語る",
+      "title": "≠ME新体制14人を披露 展望語る",
+      "source": "Yahoo!ニュース エンタメ",
+      "category": "エンタメ",
+      "publishedAt": "2026-12-09T14:48:48.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6605646?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6605648?source=rss-北村総一朗さん死去 追悼の投稿",
+      "title": "北村総一朗さん死去 追悼の投稿",
+      "source": "Yahoo!ニュース エンタメ",
+      "category": "エンタメ",
+      "publishedAt": "2026-12-09T13:42:45.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6605648?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6605647?source=rss-北村総一朗さん死去 8月体調急変",
+      "title": "北村総一朗さん死去 8月体調急変",
+      "source": "Yahoo!ニュース エンタメ",
+      "category": "エンタメ",
+      "publishedAt": "2026-12-09T13:34:28.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6605647?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6605645?source=rss-天皇杯 J2横浜FCがJ1首位破り8強",
+      "title": "天皇杯 J2横浜FCがJ1首位破り8強",
+      "source": "Yahoo!ニュース スポーツ",
+      "category": "スポーツ",
+      "publishedAt": "2026-12-09T13:32:39.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6605645?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6605642?source=rss-会期末迫る国会 関氏への追及続く",
+      "title": "会期末迫る国会 関氏への追及続く",
+      "source": "Yahoo!ニュース 国内",
+      "category": "国内",
+      "publishedAt": "2026-12-09T13:24:14.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6605642?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6605644?source=rss-三原則 緊急時の核持ち込み容認へ",
+      "title": "三原則 緊急時の核持ち込み容認へ",
+      "source": "Yahoo!ニュース 国内",
+      "category": "国内",
+      "publishedAt": "2026-12-09T13:16:12.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6605644?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6605640?source=rss-俳優・北村総一朗さん死去 91歳",
+      "title": "俳優・北村総一朗さん死去 91歳",
+      "source": "Yahoo!ニュース エンタメ",
+      "category": "エンタメ",
+      "publishedAt": "2026-12-09T12:07:23.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6605640?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6605638?source=rss-都築が芸能界引退 相方2人が声明",
+      "title": "都築が芸能界引退 相方2人が声明",
+      "source": "Yahoo!ニュース エンタメ",
+      "category": "エンタメ",
+      "publishedAt": "2026-12-09T11:46:58.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6605638?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6605637?source=rss-空港で障害 宅配便など遅れる恐れ",
+      "title": "空港で障害 宅配便など遅れる恐れ",
       "source": "Yahoo!ニュース 経済",
       "category": "経済",
-      "publishedAt": "2026-12-09T03:15:11.000Z",
+      "publishedAt": "2026-12-09T11:41:12.000Z",
       "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605574?source=rss"
+      "url": "https://news.yahoo.co.jp/pickup/6605637?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6605636?source=rss-プロ野球助っ人 なぜドミニカ勢増",
+      "title": "プロ野球助っ人 なぜドミニカ勢増",
+      "source": "Yahoo!ニュース スポーツ",
+      "category": "スポーツ",
+      "publishedAt": "2026-12-09T11:28:39.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6605636?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6605634?source=rss-クロマグロ漁獲枠拡大 安くなる?",
+      "title": "クロマグロ漁獲枠拡大 安くなる?",
+      "source": "Yahoo!ニュース 経済",
+      "category": "経済",
+      "publishedAt": "2026-12-09T11:05:57.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6605634?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6605630?source=rss-JALとANAのシステム障害が復旧",
+      "title": "JALとANAのシステム障害が復旧",
+      "source": "Yahoo!ニュース 経済",
+      "category": "経済",
+      "publishedAt": "2026-12-09T10:24:21.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6605630?source=rss"
+    },
+    {
+      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/09/2000003876/-全国の空港で手荷物・搭乗ゲートに障害 ANAのシステムに不具合【復旧】",
+      "title": "全国の空港で手荷物・搭乗ゲートに障害 ANAのシステムに不具合【復旧】",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "publishedAt": "2026-12-09T10:22:16.000Z",
+      "description": "全日本空輸（ANA）の旅客システムに不具合が発生した。空港の手荷物受託システムや搭乗口の改札機などで応答が遅くなり、国内線31便が遅延し、2便が欠航した。障害は収束傾向にあるが、具体的な復旧時期は未定という。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003876/"
+    },
+    {
+      "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6605626?source=rss-いなば猫用フード かび毒を検出",
+      "title": "いなば猫用フード かび毒を検出",
+      "source": "Yahoo!ニュース 経済",
+      "category": "経済",
+      "publishedAt": "2026-12-09T09:39:04.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6605626?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6605623?source=rss-伊達政宗の白装束 逸話は本当?",
+      "title": "伊達政宗の白装束 逸話は本当?",
+      "source": "Yahoo!ニュース 国内",
+      "category": "国内",
+      "publishedAt": "2026-12-09T09:35:54.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6605623?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6605627?source=rss-マツコ登壇 報道陣の少なさに驚き",
+      "title": "マツコ登壇 報道陣の少なさに驚き",
+      "source": "Yahoo!ニュース エンタメ",
+      "category": "エンタメ",
+      "publishedAt": "2026-12-09T09:18:01.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6605627?source=rss"
+    },
+    {
+      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/09/2000003879/-英国、16歳未満のSNS利用禁止へ 2027年5月から 違反企業には罰金最大37億円",
+      "title": "英国、16歳未満のSNS利用禁止へ 2027年5月から 違反企業には罰金最大37億円",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "publishedAt": "2026-12-09T09:06:39.000Z",
+      "description": "英政府が2027年5月26日から16歳未満のSNS利用を禁止し、違反したプラットフォームには最大1800万ポンド（約37億6000万円）または全世界の収益の10％相当の罰金が科せられる。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003879/"
+    },
+    {
+      "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6605618?source=rss-現役ドラフト DeNA関根が燕へ",
+      "title": "現役ドラフト DeNA関根が燕へ",
+      "source": "Yahoo!ニュース スポーツ",
+      "category": "スポーツ",
+      "publishedAt": "2026-12-09T08:51:47.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6605618?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6605615?source=rss-現役ドラフト 12球団の獲得一覧",
+      "title": "現役ドラフト 12球団の獲得一覧",
+      "source": "Yahoo!ニュース スポーツ",
+      "category": "スポーツ",
+      "publishedAt": "2026-12-09T08:48:54.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6605615?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース IT-https://news.yahoo.co.jp/pickup/6605617?source=rss-Claudeで暗号解読手法開発 禁止",
+      "title": "Claudeで暗号解読手法開発 禁止",
+      "source": "Yahoo!ニュース IT",
+      "category": "IT",
+      "publishedAt": "2026-12-09T08:44:47.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6605617?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6605610?source=rss-出産無償化 妊婦に約2万円給付案",
+      "title": "出産無償化 妊婦に約2万円給付案",
+      "source": "Yahoo!ニュース 国内",
+      "category": "国内",
+      "publishedAt": "2026-12-09T08:38:12.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6605610?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6605603?source=rss-13日を超える連続勤務 規制方針",
+      "title": "13日を超える連続勤務 規制方針",
+      "source": "Yahoo!ニュース 国内",
+      "category": "国内",
+      "publishedAt": "2026-12-09T08:04:40.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6605603?source=rss"
+    },
+    {
+      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/09/2000003858/-Appleのサービスで障害 「アプリ落とせない」「課金できない」などの声多数【復旧】",
+      "title": "Appleのサービスで障害 「アプリ落とせない」「課金できない」などの声多数【復旧】",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "publishedAt": "2026-12-09T07:30:43.000Z",
+      "description": "12月9日午前9時半ごろから米Appleの一部サービスで障害が発生している。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003858/"
+    },
+    {
+      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/09/2000003871/-不正アクセスで休館の「109シネマズ」11日に全館再開 チケットは窓口と券売機で販売、オンラインは再開未定",
+      "title": "不正アクセスで休館の「109シネマズ」11日に全館再開 チケットは窓口と券売機で販売、オンラインは再開未定",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "publishedAt": "2026-12-09T07:22:50.000Z",
+      "description": "10日に事前購入した客には「お持ち帰りポップコーン」をプレゼントする。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003871/"
+    },
+    {
+      "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6605597?source=rss-張本勲さんお別れ会に王貞治氏",
+      "title": "張本勲さんお別れ会に王貞治氏",
+      "source": "Yahoo!ニュース スポーツ",
+      "category": "スポーツ",
+      "publishedAt": "2026-12-09T07:03:38.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6605597?source=rss"
+    },
+    {
+      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/09/2000003869/-国民民主党に数万回のサイバー攻撃、最大924人の個人情報が漏えいか 新システムへの移行直後に被害",
+      "title": "国民民主党に数万回のサイバー攻撃、最大924人の個人情報が漏えいか 新システムへの移行直後に被害",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "publishedAt": "2026-12-09T06:56:01.000Z",
+      "description": "国民民主党は12月9日、党員・サポーター管理システムなどへの不正アクセスにより、最大924人の個人情報が漏えいした可能性があると発表した。新システムへの移行直後に数万回のサイバー攻撃を受けたという。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003869/"
+    },
+    {
+      "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6605594?source=rss-立命館守山高アメフト部 活動停止",
+      "title": "立命館守山高アメフト部 活動停止",
+      "source": "Yahoo!ニュース スポーツ",
+      "category": "スポーツ",
+      "publishedAt": "2026-12-09T06:37:06.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6605594?source=rss"
+    },
+    {
+      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/09/2000003868/-「.NET Framework」に“緊急”の脆弱性、Windowsの更新を OpenAIのAIで発見、対策にもAI活用",
+      "title": "「.NET Framework」に“緊急”の脆弱性、Windowsの更新を OpenAIのAIで発見、対策にもAI活用",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "publishedAt": "2026-12-09T06:27:09.000Z",
+      "description": "",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003868/"
+    },
+    {
+      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6605593?source=rss-四千頭身・都築拓紀が芸能界引退",
+      "title": "四千頭身・都築拓紀が芸能界引退",
+      "source": "Yahoo!ニュース エンタメ",
+      "category": "エンタメ",
+      "publishedAt": "2026-12-09T06:11:58.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6605593?source=rss"
+    },
+    {
+      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/09/2000003851/-Google、画像生成AI「Nano Banana 3」発表 無料ユーザーも利用可能",
+      "title": "Google、画像生成AI「Nano Banana 3」発表 無料ユーザーも利用可能",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "publishedAt": "2026-12-09T05:33:05.000Z",
+      "description": "Googleは、画像生成・編集AIモデルの最新版「Nano Banana 3」を発表し、GeminiアプリやGoogle検索などでグローバル提供を開始した。画像内の要素を個別に編集できるほか、レイヤー分割や透過背景の生成にも対応。Geminiアプリでは無料プランを含む18歳以上の全ユーザーが利用できる。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003851/"
+    },
+    {
+      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6605588?source=rss-このマンガがすごい!2027 1位発表",
+      "title": "このマンガがすごい!2027 1位発表",
+      "source": "Yahoo!ニュース エンタメ",
+      "category": "エンタメ",
+      "publishedAt": "2026-12-09T05:21:44.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6605588?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6605584?source=rss-三井住友信託銀 5年ルール廃止へ",
+      "title": "三井住友信託銀 5年ルール廃止へ",
+      "source": "Yahoo!ニュース 経済",
+      "category": "経済",
+      "publishedAt": "2026-12-09T04:57:50.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6605584?source=rss"
+    },
+    {
+      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/07/2000003763/-松井証券、楽天証券からの月間国内株移管額が6倍近くに 8割弱が漏えい発表以降に集中",
+      "title": "松井証券、楽天証券からの月間国内株移管額が6倍近くに 8割弱が漏えい発表以降に集中",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "publishedAt": "2026-12-09T04:54:14.000Z",
+      "description": "松井証券は12月4日、楽天証券からの11月の国内株移管額が、1?11月の単月平均の6倍弱に上っていると、ITmedia NEWSの取材に対し明らかにした。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003763/"
+    },
+    {
+      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/08/2000003832/-SBI証券、他社からの乗り換え急増 国内株の月間移管額が6.5倍に 楽天証券の漏えい影響か",
+      "title": "SBI証券、他社からの乗り換え急増 国内株の月間移管額が6.5倍に 楽天証券の漏えい影響か",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "publishedAt": "2026-12-09T04:53:42.000Z",
+      "description": "SBI証券が、他社からの国内株移管額が急増しているとITmedia NEWSの取材に対し明らかにした。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003832/"
+    },
+    {
+      "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6605577?source=rss-「闇ジビエ」横行 業界団体も懸念",
+      "title": "「闇ジビエ」横行 業界団体も懸念",
+      "source": "Yahoo!ニュース 経済",
+      "category": "経済",
+      "publishedAt": "2026-12-09T03:29:31.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6605577?source=rss"
     },
     {
       "id": "Yahoo!ニュース IT-https://news.yahoo.co.jp/pickup/6605571?source=rss-テレビ専用インスタ 日本でも提供",
@@ -61,33 +367,6 @@
       "publishedAt": "2026-12-09T03:14:29.000Z",
       "description": "",
       "url": "https://news.yahoo.co.jp/pickup/6605571?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6605569?source=rss-「闇ジビエ」横行 感染症リスクも",
-      "title": "「闇ジビエ」横行 感染症リスクも",
-      "source": "Yahoo!ニュース 経済",
-      "category": "経済",
-      "publishedAt": "2026-12-09T03:12:19.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605569?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6605570?source=rss-浜岡原発データ不正「最も深刻」",
-      "title": "浜岡原発データ不正「最も深刻」",
-      "source": "Yahoo!ニュース 経済",
-      "category": "経済",
-      "publishedAt": "2026-12-09T03:06:28.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605570?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6605573?source=rss-ナンジャタウン 休園延長で謝罪",
-      "title": "ナンジャタウン 休園延長で謝罪",
-      "source": "Yahoo!ニュース 経済",
-      "category": "経済",
-      "publishedAt": "2026-12-09T03:02:11.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605573?source=rss"
     },
     {
       "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/09/2000003718/-ITエンジニア雇用、2031年に最大76%減の試算 鍵は「AIのコードレビュー能力」 655社を米ハーバード大が分析",
@@ -115,24 +394,6 @@
       "publishedAt": "2026-12-09T02:52:18.000Z",
       "description": "",
       "url": "https://news.yahoo.co.jp/pickup/6605564?source=rss"
-    },
-    {
-      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/09/2000003858/-Appleのサービスで障害 「アプリ落とせない」「課金できない」などの声多数",
-      "title": "Appleのサービスで障害 「アプリ落とせない」「課金できない」などの声多数",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "publishedAt": "2026-12-09T02:32:38.000Z",
-      "description": "12月9日午前9時半ごろから米Appleの一部サービスで障害が発生している。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003858/"
-    },
-    {
-      "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6605560?source=rss-法相指示でも動かず 検察改革の壁",
-      "title": "法相指示でも動かず 検察改革の壁",
-      "source": "Yahoo!ニュース 国内",
-      "category": "国内",
-      "publishedAt": "2026-12-09T02:28:12.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605560?source=rss"
     },
     {
       "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6605555?source=rss-江東区に巨大DC計画 住民ら不安",
@@ -171,33 +432,6 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003852/"
     },
     {
-      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/09/2000003851/-Google、画像生成AI「Nano Banana 3」発表 無料ユーザーも利用可能",
-      "title": "Google、画像生成AI「Nano Banana 3」発表 無料ユーザーも利用可能",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "publishedAt": "2026-12-08T23:45:00.000Z",
-      "description": "Googleは、画像生成・編集AIモデルの最新版「Nano Banana 3」を発表し、GeminiアプリやGoogle検索などでグローバル提供を開始した。画像内の要素を個別に編集できるほか、レイヤー分割や透過背景の生成にも対応。Geminiアプリでは無料プランを含む18歳以上の全ユーザーが利用できる。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003851/"
-    },
-    {
-      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6605544?source=rss-アメコミのフランクミラー氏 死去",
-      "title": "アメコミのフランクミラー氏 死去",
-      "source": "Yahoo!ニュース エンタメ",
-      "category": "エンタメ",
-      "publishedAt": "2026-12-08T23:39:31.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605544?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6605543?source=rss-消費減税 与党「逆転可決」の構え",
-      "title": "消費減税 与党「逆転可決」の構え",
-      "source": "Yahoo!ニュース 国内",
-      "category": "国内",
-      "publishedAt": "2026-12-08T23:26:41.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605543?source=rss"
-    },
-    {
       "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6605541?source=rss-都税収5千億円程度を地方に配分案",
       "title": "都税収5千億円程度を地方に配分案",
       "source": "Yahoo!ニュース 国内",
@@ -223,15 +457,6 @@
       "publishedAt": "2026-12-08T22:45:47.000Z",
       "description": "",
       "url": "https://news.yahoo.co.jp/pickup/6605537?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6605538?source=rss-松本伊代とヒロミ 更年期乗り越え",
-      "title": "松本伊代とヒロミ 更年期乗り越え",
-      "source": "Yahoo!ニュース エンタメ",
-      "category": "エンタメ",
-      "publishedAt": "2026-12-08T22:45:02.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605538?source=rss"
     },
     {
       "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/09/2000003850/-メンテ3日目の「ウマ娘」「グラブル」再開見通せず……サーバ管理会社に新たな不正アクセス",
@@ -261,24 +486,6 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003848/"
     },
     {
-      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6605534?source=rss-麻枝准氏死去 オタク心射抜く天才",
-      "title": "麻枝准氏死去 オタク心射抜く天才",
-      "source": "Yahoo!ニュース エンタメ",
-      "category": "エンタメ",
-      "publishedAt": "2026-12-08T21:52:40.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605534?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6605532?source=rss-皇后雅子さま63歳 被災地への思い",
-      "title": "皇后雅子さま63歳 被災地への思い",
-      "source": "Yahoo!ニュース 国内",
-      "category": "国内",
-      "publishedAt": "2026-12-08T21:25:58.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605532?source=rss"
-    },
-    {
       "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6605529?source=rss-錣山部屋にトリリンガル15歳入門",
       "title": "錣山部屋にトリリンガル15歳入門",
       "source": "Yahoo!ニュース スポーツ",
@@ -286,15 +493,6 @@
       "publishedAt": "2026-12-08T21:10:26.000Z",
       "description": "",
       "url": "https://news.yahoo.co.jp/pickup/6605529?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6605528?source=rss-フジ生田竜聖アナ退社へ フリーに",
-      "title": "フジ生田竜聖アナ退社へ フリーに",
-      "source": "Yahoo!ニュース エンタメ",
-      "category": "エンタメ",
-      "publishedAt": "2026-12-08T21:04:22.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605528?source=rss"
     },
     {
       "id": "Yahoo!ニュース IT-https://news.yahoo.co.jp/pickup/6605526?source=rss-PASMO Androidへの移行機能停止",
@@ -324,15 +522,6 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003846/"
     },
     {
-      "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6605521?source=rss-関文科相側 寄付金巡り記載不一致",
-      "title": "関文科相側 寄付金巡り記載不一致",
-      "source": "Yahoo!ニュース 国内",
-      "category": "国内",
-      "publishedAt": "2026-12-08T13:30:02.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605521?source=rss"
-    },
-    {
       "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/08/2000003844/-Amazon、階段も上れる配達ロボットの試験運用開始 配達員の「最後の数歩」を支援",
       "title": "Amazon、階段も上れる配達ロボットの試験運用開始 配達員の「最後の数歩」を支援",
       "source": "ITmedia NEWS",
@@ -340,15 +529,6 @@
       "publishedAt": "2026-12-08T13:01:08.000Z",
       "description": "Amazonは、配達員を支援する配達ロボットの小規模な実証実験を実施していると発表した。3月に買収したスイスのフィジカルAI企業RIVRの技術を活用し、4本脚の先に車輪を備えたロボットが階段や縁石を越えて配送車から玄関先まで荷物を運ぶ。安全確保のため1台ごとに専任スタッフが同行する。",
       "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003844/"
-    },
-    {
-      "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6605518?source=rss-元中日ブライト健太氏 うつ病語る",
-      "title": "元中日ブライト健太氏 うつ病語る",
-      "source": "Yahoo!ニュース スポーツ",
-      "category": "スポーツ",
-      "publishedAt": "2026-12-08T12:55:57.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605518?source=rss"
     },
     {
       "id": "Yahoo!ニュース IT-https://news.yahoo.co.jp/pickup/6605517?source=rss-新潟県の婚活システム 情報漏えい",
@@ -360,15 +540,6 @@
       "url": "https://news.yahoo.co.jp/pickup/6605517?source=rss"
     },
     {
-      "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6605514?source=rss-扶養家族数応じ医療保険料増 検討",
-      "title": "扶養家族数応じ医療保険料増 検討",
-      "source": "Yahoo!ニュース 国内",
-      "category": "国内",
-      "publishedAt": "2026-12-08T12:39:00.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605514?source=rss"
-    },
-    {
       "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/08/2000003843/-Suno、YouTubeのAI楽曲収益化除外に「趣旨に同意」 人間の関与度を示す「Liner Notes」導入へ",
       "title": "Suno、YouTubeのAI楽曲収益化除外に「趣旨に同意」 人間の関与度を示す「Liner Notes」導入へ",
       "source": "ITmedia NEWS",
@@ -376,24 +547,6 @@
       "publishedAt": "2026-12-08T12:30:06.000Z",
       "description": "音楽生成AIを手掛けるSunoは、YouTubeが完全AI生成楽曲を収益化対象から除外する方針を示したことを受け、AIと人間の創造性に関する4原則を発表した。YouTubeの決定の趣旨に同意しつつ、収益化は人間の労力と意図で判断すべきと主張。今後数週間で、人間の関与度を示す「Liner Notes」機能やバッジを導入す...",
       "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003843/"
-    },
-    {
-      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6605513?source=rss-クリステルさん 運転中の事故謝罪",
-      "title": "クリステルさん 運転中の事故謝罪",
-      "source": "Yahoo!ニュース エンタメ",
-      "category": "エンタメ",
-      "publishedAt": "2026-12-08T12:09:13.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605513?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6605509?source=rss-ピンク・レディー NHK紅白に出場",
-      "title": "ピンク・レディー NHK紅白に出場",
-      "source": "Yahoo!ニュース エンタメ",
-      "category": "エンタメ",
-      "publishedAt": "2026-12-08T11:21:57.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605509?source=rss"
     },
     {
       "id": "Yahoo!ニュース IT-https://news.yahoo.co.jp/pickup/6605504?source=rss-ご当地Suicaを3県で導入へ JR東",
@@ -421,159 +574,6 @@
       "publishedAt": "2026-12-08T09:03:47.000Z",
       "description": "",
       "url": "https://news.yahoo.co.jp/pickup/6605498?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6605496?source=rss-馬喰町駅ドア設置「前倒し」JR東",
-      "title": "馬喰町駅ドア設置「前倒し」JR東",
-      "source": "Yahoo!ニュース 経済",
-      "category": "経済",
-      "publishedAt": "2026-12-08T08:59:33.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605496?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6605494?source=rss-ゲームクリエイター 麻枝准氏死去",
-      "title": "ゲームクリエイター 麻枝准氏死去",
-      "source": "Yahoo!ニュース エンタメ",
-      "category": "エンタメ",
-      "publishedAt": "2026-12-08T08:32:03.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605494?source=rss"
-    },
-    {
-      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/08/2000003827/-AIにクレカ番号、渡せますか？ “日本初”、AIの買い物専用カード、家計簿アプリのスマートバンクが開発",
-      "title": "AIにクレカ番号、渡せますか？ “日本初”、AIの買い物専用カード、家計簿アプリのスマートバンクが開発",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "publishedAt": "2026-12-08T07:40:08.000Z",
-      "description": "スマートバンクは12月8日、ウォレットアプリ「ワンバンク」で、AIエージェント専用のプリペイドカード「ワンバンク AIカード」の提供を始めた。開発のきっかけや、AIによる意図しない購入への備えを同社に聞いた。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003827/"
-    },
-    {
-      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/08/2000003832/-SBI証券、他社からの乗り換え急増 国内株の月間移管額が6.5倍に 楽天証券の漏えい影響か",
-      "title": "SBI証券、他社からの乗り換え急増 国内株の月間移管額が6.5倍に 楽天証券の漏えい影響か",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "publishedAt": "2026-12-08T07:35:05.000Z",
-      "description": "SBI証券が、他社からの国内株移管額が急増しているとITmedia NEWSの取材に対し明らかにした。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003832/"
-    },
-    {
-      "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6605487?source=rss-「私的訓練」で死亡 陸幕長が言及",
-      "title": "「私的訓練」で死亡 陸幕長が言及",
-      "source": "Yahoo!ニュース 国内",
-      "category": "国内",
-      "publishedAt": "2026-12-08T07:26:18.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605487?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース IT-https://news.yahoo.co.jp/pickup/6605485?source=rss-KARTE 情報流出2億件超す可能性",
-      "title": "KARTE 情報流出2億件超す可能性",
-      "source": "Yahoo!ニュース IT",
-      "category": "IT",
-      "publishedAt": "2026-12-08T06:59:03.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605485?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6605474?source=rss-実写「笑ゥせぇるすまん」放送へ",
-      "title": "実写「笑ゥせぇるすまん」放送へ",
-      "source": "Yahoo!ニュース エンタメ",
-      "category": "エンタメ",
-      "publishedAt": "2026-12-08T04:50:05.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605474?source=rss"
-    },
-    {
-      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/08/2000003823/-「3COINS」などの公式通販「PAL CLOSET」に不正アクセス、退会者含む会員情報約960万件漏えい",
-      "title": "「3COINS」などの公式通販「PAL CLOSET」に不正アクセス、退会者含む会員情報約960万件漏えい",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "publishedAt": "2026-12-08T04:20:46.000Z",
-      "description": "スリコやチャオパニックなど多数のブランドを展開するパル社の通販サイト「PAL CLOSET」に不正アクセス。退会者を含む会員情報約960万件（うち約408万件は注文情報）が外部へ流出した。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003823/"
-    },
-    {
-      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/08/2000003818/-楽天グループ、24時間体制でダークウェブ監視中 「会員情報ダークウェブで販売か」報道にコメント",
-      "title": "楽天グループ、24時間体制でダークウェブ監視中 「会員情報ダークウェブで販売か」報道にコメント",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "publishedAt": "2026-12-08T03:26:23.000Z",
-      "description": "ダークウェブでは、国内外の大手企業から「情報を盗んだ」と称して、真偽不明のデータを売り出す投稿が後を絶たない。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003818/"
-    },
-    {
-      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/08/2000003819/-AnthropicのアモデイCEO、中国を含むAI開発の世界的な一時停止に条件付きで賛成",
-      "title": "AnthropicのアモデイCEO、中国を含むAI開発の世界的な一時停止に条件付きで賛成",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "publishedAt": "2026-12-08T03:19:32.000Z",
-      "description": "Anthropicのダリオ・アモデイCEOは、中国を含む世界規模でのAI開発の一時停止が検証可能な形で実現するなら賛成する考えをXで示した。ただ実現性は極めて低いとし、民主主義国の法規制や対中輸出規制を組み合わせた開発の減速を改めて提案。安全規制への姿勢を巡る批判にも反論し、立法への積極関与を表明した。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003819/"
-    },
-    {
-      "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6605460?source=rss-SB 広島からFAの森下暢仁を獲得",
-      "title": "SB 広島からFAの森下暢仁を獲得",
-      "source": "Yahoo!ニュース スポーツ",
-      "category": "スポーツ",
-      "publishedAt": "2026-12-08T03:03:39.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605460?source=rss"
-    },
-    {
-      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/08/2000003685/-「GitHub Copilot」導入企業、ITエンジニア新規採用が29％減 若手は約4割減 MITとMicrosoftが5414社を分析",
-      "title": "「GitHub Copilot」導入企業、ITエンジニア新規採用が29％減 若手は約4割減 MITとMicrosoftが5414社を分析",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "publishedAt": "2026-12-08T03:00:00.000Z",
-      "description": "米マサチューセッツ工科大学（MIT）とMicrosoft Researchに所属する研究者らが発表した論文「AI-Assisted Programming and Labor Demand」は、AIコーディング支援ツールの企業導入が、技術職の採用や雇用構造に与える因果効果を分析した研究報告だ。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003685/"
-    },
-    {
-      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/08/2000003815/-カゴヤの電源障害、原因は安全装置の設定不備 落雷がきっかけ",
-      "title": "カゴヤの電源障害、原因は安全装置の設定不備 落雷がきっかけ",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "publishedAt": "2026-12-08T02:48:23.000Z",
-      "description": "ブレーカーの役割を担う安全装置の設定が適切に変更されていなかったことが原因。設備自体の不具合や、設備への不正アクセスが原因ではないという。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003815/"
-    },
-    {
-      "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6605453?source=rss-大谷のアニメカード 1億円超落札",
-      "title": "大谷のアニメカード 1億円超落札",
-      "source": "Yahoo!ニュース スポーツ",
-      "category": "スポーツ",
-      "publishedAt": "2026-12-08T02:43:50.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605453?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6605456?source=rss-伊藤光氏 コーチ補佐でDeNA復帰",
-      "title": "伊藤光氏 コーチ補佐でDeNA復帰",
-      "source": "Yahoo!ニュース スポーツ",
-      "category": "スポーツ",
-      "publishedAt": "2026-12-08T02:43:50.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605456?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6605442?source=rss-SNSで炎上の小園海斗 記者の思い",
-      "title": "SNSで炎上の小園海斗 記者の思い",
-      "source": "Yahoo!ニュース スポーツ",
-      "category": "スポーツ",
-      "publishedAt": "2026-12-08T00:04:05.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605442?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6605426?source=rss-U17W杯 日本は2大会連続8強敗退",
-      "title": "U17W杯 日本は2大会連続8強敗退",
-      "source": "Yahoo!ニュース スポーツ",
-      "category": "スポーツ",
-      "publishedAt": "2026-12-07T21:12:09.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605426?source=rss"
     }
   ]
 }
