@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T09:16:06.975Z",
+  "updatedAt": "2026-12-11T05:34:59.032Z",
   "generatedBy": "GitHub Actions",
   "feeds": [
     {
@@ -36,31 +36,463 @@
   "errors": [],
   "items": [
     {
-      "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6605742?source=rss-青学・原監督退任へ 今後は相談役",
-      "title": "青学・原監督退任へ 今後は相談役",
+      "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6605841?source=rss-回転寿司は「2強時代」に突入か",
+      "title": "回転寿司は「2強時代」に突入か",
+      "source": "Yahoo!ニュース 経済",
+      "category": "経済",
+      "publishedAt": "2026-12-11T05:32:38.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6605841?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6605836?source=rss-青学・原監督退任へ 3年間の準備",
+      "title": "青学・原監督退任へ 3年間の準備",
       "source": "Yahoo!ニュース スポーツ",
       "category": "スポーツ",
-      "publishedAt": "2026-12-10T08:53:37.000Z",
+      "publishedAt": "2026-12-11T05:02:17.000Z",
       "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605742?source=rss"
+      "url": "https://news.yahoo.co.jp/pickup/6605836?source=rss"
+    },
+    {
+      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/11/2000003954/-「イラストAC」運営会社に不正アクセス、クリエイターの個人情報漏えい 休止1週間、再開めどたたず",
+      "title": "「イラストAC」運営会社に不正アクセス、クリエイターの個人情報漏えい 休止1週間、再開めどたたず",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "publishedAt": "2026-12-11T04:06:11.000Z",
+      "description": "漏洩した可能性がある情報には、イラストレーター100人のメールアドレスや、「動画AC」クリエイターの本人確認書類画像3人分などが含まれているという。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003954/"
+    },
+    {
+      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/11/2000003953/-Google、音声文字起こし特化の「Gemini Transcribe 1」発表 YouTubeの字幕も高精度に",
+      "title": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表 YouTubeの字幕も高精度に",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "publishedAt": "2026-12-11T03:32:56.000Z",
+      "description": "Googleは、文字起こし特化型AIモデル「Gemini Transcribe 1」とリアルタイム用の「Gemini Transcribe Live 1」を発表した。精度向上とAPI料金の引き下げを実現し、開発者や企業向けに提供する。一般向けには同日からGeminiアプリとYouTubeの自動字幕に導入し、Chrome...",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003953/"
+    },
+    {
+      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6605824?source=rss-レミオ 番組観覧当選メール誤配信",
+      "title": "レミオ 番組観覧当選メール誤配信",
+      "source": "Yahoo!ニュース エンタメ",
+      "category": "エンタメ",
+      "publishedAt": "2026-12-11T03:09:01.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6605824?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6605825?source=rss-香取慎吾 首相役は僕にとって転機",
+      "title": "香取慎吾 首相役は僕にとって転機",
+      "source": "Yahoo!ニュース エンタメ",
+      "category": "エンタメ",
+      "publishedAt": "2026-12-11T03:07:01.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6605825?source=rss"
+    },
+    {
+      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/11/2000003900/-AI活用で浮いた時間、休憩・余暇に回らず 85％が別の仕事に デンマーク2.5万人対象、2025年の調査",
+      "title": "AI活用で浮いた時間、休憩・余暇に回らず 85％が別の仕事に デンマーク2.5万人対象、2025年の調査",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "publishedAt": "2026-12-11T03:00:00.000Z",
+      "description": "米シカゴ大学とデンマークのコペンハーゲン大学に所属する研究者らが2025年5月に発表した論文「Still Waters, Rapid Currents: Early Labor Market Transformation Under Generative AI」は、生成AIの普及が労働者の賃金や労働時間、業務内容に与え...",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003900/"
+    },
+    {
+      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6605823?source=rss-紅白ウラトーク オードリーが司会",
+      "title": "紅白ウラトーク オードリーが司会",
+      "source": "Yahoo!ニュース エンタメ",
+      "category": "エンタメ",
+      "publishedAt": "2026-12-11T02:48:16.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6605823?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6605815?source=rss-「おばさん」忘年会で受けた暴言",
+      "title": "「おばさん」忘年会で受けた暴言",
+      "source": "Yahoo!ニュース 国内",
+      "category": "国内",
+      "publishedAt": "2026-12-11T02:34:06.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6605815?source=rss"
     },
     {
       "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/10/2000003927/-Luup、「私は飲酒運転してません」ラッピングのキックボード展開 年末にかけ注意喚起 夜は光る",
       "title": "Luup、「私は飲酒運転してません」ラッピングのキックボード展開 年末にかけ注意喚起 夜は光る",
       "source": "ITmedia NEWS",
       "category": "IT",
-      "publishedAt": "2026-12-10T08:49:30.000Z",
+      "publishedAt": "2026-12-11T02:20:24.000Z",
       "description": "Luupが「私は飲酒運転してません」という文言をラッピングした電動キックボードの展開を発表した。安全啓発運動の一環として、同日から年末にかけて渋谷で30台以上を展開。飲酒運転の防止につなげるという。",
       "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003927/"
     },
     {
-      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6605743?source=rss-吉井和哉 喉頭がん経て生じた変化",
-      "title": "吉井和哉 喉頭がん経て生じた変化",
+      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/11/2000003947/-グーグルマップの悪質口コミに140万円の賠償命令 投稿者特定の調査費用を全額認定",
+      "title": "グーグルマップの悪質口コミに140万円の賠償命令 投稿者特定の調査費用を全額認定",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "publishedAt": "2026-12-11T02:20:16.000Z",
+      "description": "飼い猫の検査費に不満を抱いた母子が2023年9月にグーグルマップへ投稿した口コミを巡る訴訟で、大阪地裁は慰謝料計70万円に加え、投稿者特定の調査費用約60万円の全額を損害と認めた。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003947/"
+    },
+    {
+      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/11/2000003946/-Meta、AIエージェント「Muse」でAdobeと連携 PhotoshopやAcrobatの機能を呼び出し可能に（まずは米国で）",
+      "title": "Meta、AIエージェント「Muse」でAdobeと連携 PhotoshopやAcrobatの機能を呼び出し可能に（まずは米国で）",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "publishedAt": "2026-12-11T02:14:25.000Z",
+      "description": "Metaは、中小企業向けAI機能「Muse for Small Business」にAdobeなど7社のサービスと連携するコネクタを発表した。Adobeは米国を皮切りに「Adobe for Muse」を提供し、PhotoshopやAcrobatなどをMuseから呼び出せるようにする。同社はClaude向け画像編集やCo...",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003946/"
+    },
+    {
+      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/11/2000003945/-GMO系「あんしんWPサーバー」不正アクセス、顧客のデータベースなど漏えい 管理者権限奪われる",
+      "title": "GMO系「あんしんWPサーバー」不正アクセス、顧客のデータベースなど漏えい 管理者権限奪われる",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "publishedAt": "2026-12-11T02:09:31.000Z",
+      "description": "一部の顧客のWebサイトに不正なプログラムが設置され、サーバの管理者権限を取得されたことで、顧客情報を含むデータが外部に持ち出されたことが判明した。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003945/"
+    },
+    {
+      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/11/2000003944/-サッカー協会アプリ、約250万件に漏えいのおそれ 退会者の顔写真も──JFA「保持期間は定めておらず」",
+      "title": "サッカー協会アプリ、約250万件に漏えいのおそれ 退会者の顔写真も──JFA「保持期間は定めておらず」",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "publishedAt": "2026-12-11T01:31:03.000Z",
+      "description": "日本サッカー協会（JFA）は12月9日、公式アプリ「JFA Passport」への不正アクセスを巡り、JFA ID会員の情報約250万件に漏えいのおそれがあると発表した。ITmedia NEWSの取材に対し、退会者の顔写真などの情報を、保持期間を定めずに残していると回答した。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003944/"
+    },
+    {
+      "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6605811?source=rss-サントリー障害 11日出荷業務停止",
+      "title": "サントリー障害 11日出荷業務停止",
+      "source": "Yahoo!ニュース 経済",
+      "category": "経済",
+      "publishedAt": "2026-12-11T01:26:45.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6605811?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース IT-https://news.yahoo.co.jp/pickup/6605806?source=rss-楽天証券 情報最大163万件漏えい",
+      "title": "楽天証券 情報最大163万件漏えい",
+      "source": "Yahoo!ニュース IT",
+      "category": "IT",
+      "publishedAt": "2026-12-11T01:13:10.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6605806?source=rss"
+    },
+    {
+      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/11/2000003943/-YouTube、書籍専用ページを開設 オーディオブック市場でAudible対抗か",
+      "title": "YouTube、書籍専用ページを開設 オーディオブック市場でAudible対抗か",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "publishedAt": "2026-12-11T01:02:43.000Z",
+      "description": "YouTubeは、書籍関連コンテンツを集約した専用ページ「youtube.com/books」を米国で開設したと発表した。公式のオーディオブックに加え、書評や読書会、作家による動画などをジャンル別に探せる。読みたい本リストへの保存や途中再開機能、YouTube Shoppingによる書籍販売リンクも備え、2027年にさ...",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003943/"
+    },
+    {
+      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/11/2000003942/-「食べログ」開発環境に不正アクセス 氏名など8.5万件流出の恐れ 開発パートナー向けゲートウェイから侵入",
+      "title": "「食べログ」開発環境に不正アクセス 氏名など8.5万件流出の恐れ 開発パートナー向けゲートウェイから侵入",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "publishedAt": "2026-12-11T01:01:09.000Z",
+      "description": "攻撃者は、外部の開発パートナーが開発環境へ接続するために公開していたゲートウェイで、IPアドレスによるアクセス制限を回避して開発環境に侵入していた。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003942/"
+    },
+    {
+      "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6605809?source=rss-久保建英 全3得点に絡む大活躍",
+      "title": "久保建英 全3得点に絡む大活躍",
+      "source": "Yahoo!ニュース スポーツ",
+      "category": "スポーツ",
+      "publishedAt": "2026-12-11T00:58:42.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6605809?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース IT-https://news.yahoo.co.jp/pickup/6605808?source=rss-MS製品脆弱性 政府更新呼びかけ",
+      "title": "MS製品脆弱性 政府更新呼びかけ",
+      "source": "Yahoo!ニュース IT",
+      "category": "IT",
+      "publishedAt": "2026-12-11T00:54:22.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6605808?source=rss"
+    },
+    {
+      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/11/2000003864/-プリンタのQRコードを読み取ったらアダルトサイトに飛ばされた 英国各地のXerox製品で 原因は……",
+      "title": "プリンタのQRコードを読み取ったらアダルトサイトに飛ばされた 英国各地のXerox製品で 原因は……",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "publishedAt": "2026-12-11T00:47:00.000Z",
+      "description": "米Xeroxのプリンタに付いていたQRコードを読み取ったらアダルトサイトにつながった――英国でそんな事案が報告された。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003864/"
+    },
+    {
+      "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6605804?source=rss-ジャングリア最低でも1者買収提案",
+      "title": "ジャングリア最低でも1者買収提案",
+      "source": "Yahoo!ニュース 経済",
+      "category": "経済",
+      "publishedAt": "2026-12-11T00:38:30.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6605804?source=rss"
+    },
+    {
+      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/11/2000003941/-楽天証券も「KARTE」経由で漏えい 顧客情報最大156万8000件",
+      "title": "楽天証券も「KARTE」経由で漏えい 顧客情報最大156万8000件",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "publishedAt": "2026-12-11T00:34:13.000Z",
+      "description": "11月に発表した自社サーバへの不正アクセスによる漏えいと異なり、他社のサービス経由で漏えいした事案だ。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003941/"
+    },
+    {
+      "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6605802?source=rss-日経平均株価 一時2000円超下落",
+      "title": "日経平均株価 一時2000円超下落",
+      "source": "Yahoo!ニュース 経済",
+      "category": "経済",
+      "publishedAt": "2026-12-11T00:21:36.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6605802?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6605801?source=rss-中国車輸出 初の1000万台突破",
+      "title": "中国車輸出 初の1000万台突破",
+      "source": "Yahoo!ニュース 経済",
+      "category": "経済",
+      "publishedAt": "2026-12-11T00:08:47.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6605801?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6605798?source=rss-小沢氏系新党 年内結成で調整",
+      "title": "小沢氏系新党 年内結成で調整",
+      "source": "Yahoo!ニュース 国内",
+      "category": "国内",
+      "publishedAt": "2026-12-11T00:03:50.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6605798?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6605796?source=rss-好きな女性アナTBS田村アナ3連覇",
+      "title": "好きな女性アナTBS田村アナ3連覇",
       "source": "Yahoo!ニュース エンタメ",
       "category": "エンタメ",
-      "publishedAt": "2026-12-10T08:49:19.000Z",
+      "publishedAt": "2026-12-10T23:44:08.000Z",
       "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605743?source=rss"
+      "url": "https://news.yahoo.co.jp/pickup/6605796?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6605794?source=rss-MLBロックアウト 初交渉進展なし",
+      "title": "MLBロックアウト 初交渉進展なし",
+      "source": "Yahoo!ニュース スポーツ",
+      "category": "スポーツ",
+      "publishedAt": "2026-12-10T23:28:34.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6605794?source=rss"
+    },
+    {
+      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/11/2000003939/-Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了 日本でも有料プランで利用可能に",
+      "title": "Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了 日本でも有料プランで利用可能に",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "publishedAt": "2026-12-10T23:27:01.000Z",
+      "description": "Anthropicは、常時稼働型AIエージェント「Claude Duet」の研究プレビューを終了し、待機リストを撤廃したと発表した。日本を含む150以上の国と地域でProやMax、Ultraなどの有料プラン向けに提供し、Teamプランでも12月17日に有効化する。承認頻度を約3分の1減らし、機能連携も強化した。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003939/"
+    },
+    {
+      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/11/2000003937/-全銀協、12万人分の個人情報漏えいの恐れ 一部借り入れ情報も 「タイムズカー」漏えいの申告者にも影響か",
+      "title": "全銀協、12万人分の個人情報漏えいの恐れ 一部借り入れ情報も 「タイムズカー」漏えいの申告者にも影響か",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "publishedAt": "2026-12-10T23:14:43.000Z",
+      "description": "漏えいの対象となった申し込み時期（9月14日以降）は、タイムズカー漏えい被害者が申告した時期と重なっている。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003937/"
+    },
+    {
+      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6605792?source=rss-田中圭3年ぶり連ドラ主演 金髪姿",
+      "title": "田中圭3年ぶり連ドラ主演 金髪姿",
+      "source": "Yahoo!ニュース エンタメ",
+      "category": "エンタメ",
+      "publishedAt": "2026-12-10T23:12:09.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6605792?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6605787?source=rss-芥川賞候補5作発表 19歳大学生ら",
+      "title": "芥川賞候補5作発表 19歳大学生ら",
+      "source": "Yahoo!ニュース 国内",
+      "category": "国内",
+      "publishedAt": "2026-12-10T22:50:35.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6605787?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6605788?source=rss-ポール・サイモン 4月に来日公演",
+      "title": "ポール・サイモン 4月に来日公演",
+      "source": "Yahoo!ニュース エンタメ",
+      "category": "エンタメ",
+      "publishedAt": "2026-12-10T22:49:18.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6605788?source=rss"
+    },
+    {
+      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/11/2000003938/-国税庁サイト停止続く 「不審な通信」で9日夜からメンテ、復旧のめど示さず",
+      "title": "国税庁サイト停止続く 「不審な通信」で9日夜からメンテ、復旧のめど示さず",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "publishedAt": "2026-12-10T22:45:59.000Z",
+      "description": "12月9日夜から停止中。11日朝の時点でも復旧しておらず、仮ページが表示される状態だ。復旧のめども示していない。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003938/"
+    },
+    {
+      "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6605784?source=rss-就活前倒しへ 選考3月、内定7月に",
+      "title": "就活前倒しへ 選考3月、内定7月に",
+      "source": "Yahoo!ニュース 経済",
+      "category": "経済",
+      "publishedAt": "2026-12-10T22:18:47.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6605784?source=rss"
+    },
+    {
+      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/11/2000003936/-TIME誌の2026年の「今年の人」はAnthropicのアモデイCEO AIの可能性と危険性を象徴",
+      "title": "TIME誌の2026年の「今年の人」はAnthropicのアモデイCEO AIの可能性と危険性を象徴",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "publishedAt": "2026-12-10T22:11:07.000Z",
+      "description": "TIME誌は、2026年の「今年の人」にAnthropicのダリオ・アモデイCEOを選出した。同氏は2025年の「AIの設計者たち」の1人でもあり、2年連続で表紙を飾る。「今年の人」は、良くも悪くもその年に大きな影響を与えた人物を選ぶものだ。特集では、AIの危険性を警告しながら開発競争を主導する同氏の矛盾にも焦点を当て...",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003936/"
+    },
+    {
+      "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6605783?source=rss-楽天 今季までロッテのソト獲得へ",
+      "title": "楽天 今季までロッテのソト獲得へ",
+      "source": "Yahoo!ニュース スポーツ",
+      "category": "スポーツ",
+      "publishedAt": "2026-12-10T21:55:30.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6605783?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6605778?source=rss-安保関連費5年総額80兆円超 調整",
+      "title": "安保関連費5年総額80兆円超 調整",
+      "source": "Yahoo!ニュース 国内",
+      "category": "国内",
+      "publishedAt": "2026-12-10T14:37:17.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6605778?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6605740?source=rss-なぜ配信で刺激的な作品可能 考察",
+      "title": "なぜ配信で刺激的な作品可能 考察",
+      "source": "Yahoo!ニュース エンタメ",
+      "category": "エンタメ",
+      "publishedAt": "2026-12-10T14:25:17.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6605740?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6605774?source=rss-高齢者の定義 働く現場に見る論点",
+      "title": "高齢者の定義 働く現場に見る論点",
+      "source": "Yahoo!ニュース 国内",
+      "category": "国内",
+      "publishedAt": "2026-12-10T13:56:51.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6605774?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース IT-https://news.yahoo.co.jp/pickup/6605773?source=rss-SNS発達 芸能界「禊」働きにくく",
+      "title": "SNS発達 芸能界「禊」働きにくく",
+      "source": "Yahoo!ニュース IT",
+      "category": "IT",
+      "publishedAt": "2026-12-10T13:52:57.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6605773?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース IT-https://news.yahoo.co.jp/pickup/6605772?source=rss-全銀協 借り入れ情報など流出か",
+      "title": "全銀協 借り入れ情報など流出か",
+      "source": "Yahoo!ニュース IT",
+      "category": "IT",
+      "publishedAt": "2026-12-10T13:46:37.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6605772?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6605768?source=rss-島田麻央SP首位 今季世界最高点",
+      "title": "島田麻央SP首位 今季世界最高点",
+      "source": "Yahoo!ニュース スポーツ",
+      "category": "スポーツ",
+      "publishedAt": "2026-12-10T13:04:43.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6605768?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6605769?source=rss-原晋監督 退任理由は「体制確立」",
+      "title": "原晋監督 退任理由は「体制確立」",
+      "source": "Yahoo!ニュース スポーツ",
+      "category": "スポーツ",
+      "publishedAt": "2026-12-10T13:02:05.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6605769?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6605763?source=rss-前防衛相 私的訓練聞いたことない",
+      "title": "前防衛相 私的訓練聞いたことない",
+      "source": "Yahoo!ニュース 国内",
+      "category": "国内",
+      "publishedAt": "2026-12-10T12:35:11.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6605763?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6605758?source=rss-国会会期延長へ 1週間を軸に調整",
+      "title": "国会会期延長へ 1週間を軸に調整",
+      "source": "Yahoo!ニュース 国内",
+      "category": "国内",
+      "publishedAt": "2026-12-10T12:07:59.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6605758?source=rss"
+    },
+    {
+      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/10/2000003934/-200人超の「AI上司」導入で、部下の働き方はどう変わった？ 見えてきたメリットと限界 NTTドコモビジネスに狙いを聞いた",
+      "title": "200人超の「AI上司」導入で、部下の働き方はどう変わった？ 見えてきたメリットと限界 NTTドコモビジネスに狙いを聞いた",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "publishedAt": "2026-12-10T12:07:34.000Z",
+      "description": "NTTドコモビジネスの社内に200人超の「AI上司」がいる。資料レビューから業務相談までこなし、上司の性格や仕事の“流儀”も反映する。どうやって作り、上司と部下の働き方はどう変わったのか。双方に話を聞いた。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003934/"
+    },
+    {
+      "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6605759?source=rss-有馬 ダノンデサイル歴代最多得票",
+      "title": "有馬 ダノンデサイル歴代最多得票",
+      "source": "Yahoo!ニュース スポーツ",
+      "category": "スポーツ",
+      "publishedAt": "2026-12-10T12:05:34.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6605759?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6605751?source=rss-オタフク 天かす167万個自主回収",
+      "title": "オタフク 天かす167万個自主回収",
+      "source": "Yahoo!ニュース 経済",
+      "category": "経済",
+      "publishedAt": "2026-12-10T10:33:30.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6605751?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6605750?source=rss-金明輝氏の指導者ライセンス失効",
+      "title": "金明輝氏の指導者ライセンス失効",
+      "source": "Yahoo!ニュース スポーツ",
+      "category": "スポーツ",
+      "publishedAt": "2026-12-10T10:20:55.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6605750?source=rss"
+    },
+    {
+      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/10/2000003908/-電池もモーターもなしで動く電通大の謎ロボット、その動力は……カイワレダイコン！？ 開発の狙いは",
+      "title": "電池もモーターもなしで動く電通大の謎ロボット、その動力は……カイワレダイコン！？ 開発の狙いは",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "publishedAt": "2026-12-10T09:00:00.000Z",
+      "description": "電気通信大学の新竹純准教授らが、自らまいた種が育つ力で進むロボットを開発した。実験では30日間で約24センチ移動したというが、どういった狙いがあるのか。研究室を訪ね、新竹准教授に話を聞いた。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003908/"
     },
     {
       "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6605733?source=rss-飲むどん兵衛の活用法 日清も驚き",
@@ -72,24 +504,6 @@
       "url": "https://news.yahoo.co.jp/pickup/6605733?source=rss"
     },
     {
-      "id": "Yahoo!ニュース IT-https://news.yahoo.co.jp/pickup/6605736?source=rss-国民民主HP 攻撃受け閲覧できず",
-      "title": "国民民主HP 攻撃受け閲覧できず",
-      "source": "Yahoo!ニュース IT",
-      "category": "IT",
-      "publishedAt": "2026-12-10T08:34:58.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605736?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6605729?source=rss-原監督 最後は「羽ばたけ大作戦」",
-      "title": "原監督 最後は「羽ばたけ大作戦」",
-      "source": "Yahoo!ニュース スポーツ",
-      "category": "スポーツ",
-      "publishedAt": "2026-12-10T08:21:37.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605729?source=rss"
-    },
-    {
       "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/10/2000003926/-学研の共通IDに不正アクセス 未成年含む最大262万件の個人情報漏えい",
       "title": "学研の共通IDに不正アクセス 未成年含む最大262万件の個人情報漏えい",
       "source": "ITmedia NEWS",
@@ -99,15 +513,6 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003926/"
     },
     {
-      "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6605720?source=rss-犯罪被害給付金 性差解消し増額へ",
-      "title": "犯罪被害給付金 性差解消し増額へ",
-      "source": "Yahoo!ニュース 国内",
-      "category": "国内",
-      "publishedAt": "2026-12-10T07:19:55.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605720?source=rss"
-    },
-    {
       "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/10/2000003921/-緊急メンテ中の「ウマ娘」「グラブル」など、AWSに移行へ 約2週間で再開目指す",
       "title": "緊急メンテ中の「ウマ娘」「グラブル」など、AWSに移行へ 約2週間で再開目指す",
       "source": "ITmedia NEWS",
@@ -115,51 +520,6 @@
       "publishedAt": "2026-12-10T07:14:22.000Z",
       "description": "グラブルは12月21日、ウマ娘は12月23日、プリコネは24日の再開を目指している。",
       "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003921/"
-    },
-    {
-      "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6605717?source=rss-青学大の原監督 来年箱根で退任へ",
-      "title": "青学大の原監督 来年箱根で退任へ",
-      "source": "Yahoo!ニュース スポーツ",
-      "category": "スポーツ",
-      "publishedAt": "2026-12-10T06:56:41.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605717?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6605715?source=rss-尚弥vs.バムは破談と報道 背景は",
-      "title": "尚弥vs.バムは破談と報道 背景は",
-      "source": "Yahoo!ニュース スポーツ",
-      "category": "スポーツ",
-      "publishedAt": "2026-12-10T06:40:26.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605715?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6605713?source=rss-雛形あきこ 野田義治氏の葬儀で涙",
-      "title": "雛形あきこ 野田義治氏の葬儀で涙",
-      "source": "Yahoo!ニュース エンタメ",
-      "category": "エンタメ",
-      "publishedAt": "2026-12-10T06:33:40.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605713?source=rss"
-    },
-    {
-      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/10/2000003917/-DeNA、スポーツ・スマートシティ事業を5年で倍増へ eスポーツ大会運営に本格参入",
-      "title": "DeNA、スポーツ・スマートシティ事業を5年で倍増へ eスポーツ大会運営に本格参入",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "publishedAt": "2026-12-10T05:58:43.000Z",
-      "description": "DeNAは12月9日、ライアットゲームズとの提携で2027年から2年間「ヴァロラント」の国内公式大会を主催すると発表し、スポーツ・スマートシティ事業の売上収益を5年間で倍増させる方針を明らかにした。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003917/"
-    },
-    {
-      "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6605710?source=rss-中谷潤人 来年2月にカルデナス戦",
-      "title": "中谷潤人 来年2月にカルデナス戦",
-      "source": "Yahoo!ニュース スポーツ",
-      "category": "スポーツ",
-      "publishedAt": "2026-12-10T05:50:59.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605710?source=rss"
     },
     {
       "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6605707?source=rss-日村勇紀 段階的な活動再開目指す",
@@ -178,339 +538,6 @@
       "publishedAt": "2026-12-10T05:03:45.000Z",
       "description": "",
       "url": "https://news.yahoo.co.jp/pickup/6605706?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6605704?source=rss-K-POPハマる若者 背景に韓国政策",
-      "title": "K-POPハマる若者 背景に韓国政策",
-      "source": "Yahoo!ニュース 経済",
-      "category": "経済",
-      "publishedAt": "2026-12-10T04:51:33.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605704?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6605705?source=rss-積水ハウス 9年ぶりに社長交代へ",
-      "title": "積水ハウス 9年ぶりに社長交代へ",
-      "source": "Yahoo!ニュース 経済",
-      "category": "経済",
-      "publishedAt": "2026-12-10T04:43:43.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605705?source=rss"
-    },
-    {
-      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/10/2000003913/-NHNテコラスへの不正アクセス、メール配信「MMDS」の顧客情報漏えいか 「ウマ娘」などは停止続く",
-      "title": "NHNテコラスへの不正アクセス、メール配信「MMDS」の顧客情報漏えいか 「ウマ娘」などは停止続く",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "publishedAt": "2026-12-10T04:35:25.000Z",
-      "description": "MMDSの他、同社が管理するサーバも影響を受けており、Cygamesの「ウマ娘 プリティーダービー」などが調査のため停止している。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003913/"
-    },
-    {
-      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/10/2000003912/-ARグラス「Rokid Max 2」は仕事に使えるか、Macで検証 “惜しい”部分をCodexでひと工夫",
-      "title": "ARグラス「Rokid Max 2」は仕事に使えるか、Macで検証 “惜しい”部分をCodexでひと工夫",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "publishedAt": "2026-12-10T04:27:01.000Z",
-      "description": "ARグラスは映画やゲーム向けと思われがちだが、PCにつなげば外付けディスプレイにもなる。11月から公式サイトでも買えるようになった「Rokid Max 2」は、多くの近視の人がインサートレンズなしで使えるのも魅力だ。ただ仕事で使うには惜しいところがある。MacBook Proにつないで実力を確かめつつ、そこをCodex...",
-      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003912/"
-    },
-    {
-      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/10/2000003909/-米中がAI巡り予備的協議 首脳会談に向け「協力できる余地あるかも」 米国務長官が説明",
-      "title": "米中がAI巡り予備的協議 首脳会談に向け「協力できる余地あるかも」 米国務長官が説明",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "publishedAt": "2026-12-10T04:11:33.000Z",
-      "description": "米中は9月の首脳会談でAIのリスクに関する対話枠組みの設立で合意しており、ルビオ米国務長官は12月9日、今月の首脳会談に向けたAIの安全管理を巡る予備的な交渉が行われていると明らかにした。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003909/"
-    },
-    {
-      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6605700?source=rss-「М-1審査員への審査」年々激化",
-      "title": "「М-1審査員への審査」年々激化",
-      "source": "Yahoo!ニュース エンタメ",
-      "category": "エンタメ",
-      "publishedAt": "2026-12-10T04:07:24.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605700?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6605697?source=rss-国家公務員にボーナス 平均78万円",
-      "title": "国家公務員にボーナス 平均78万円",
-      "source": "Yahoo!ニュース 経済",
-      "category": "経済",
-      "publishedAt": "2026-12-10T03:41:23.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605697?source=rss"
-    },
-    {
-      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/10/2000003906/-空港システム障害の影響で「ゆうパック」配達に一部遅れ",
-      "title": "空港システム障害の影響で「ゆうパック」配達に一部遅れ",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "publishedAt": "2026-12-10T03:34:18.000Z",
-      "description": "全国的に航空便が遅延・欠航したため、航空便で輸送するゆうパックと郵便物の配達に一部遅れが見込まれるという。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003906/"
-    },
-    {
-      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/10/2000003896/-「クリスタ」開発元からイラストSNS 独自レコメンドで「アルゴリズムに埋もれ届かない」解消を志向",
-      "title": "「クリスタ」開発元からイラストSNS 独自レコメンドで「アルゴリズムに埋もれ届かない」解消を志向",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "publishedAt": "2026-12-10T03:24:09.000Z",
-      "description": "イラスト制作ソフト「CLIP STUDIO PAINT」を手掛けるセルシスは12月9日、イラスト投稿SNS「Chiact」（チアクト）を発表した。同日から無料でオープンβ版を提供している。主要なSNSがアルゴリズムに基づくコンテンツの掲出を進める中「アルゴリズムに埋もれて届けたい人に届かないというクリエイターの負担をな...",
-      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003896/"
-    },
-    {
-      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6605694?source=rss-銀杏BOYZ 当日に出演見合わせ",
-      "title": "銀杏BOYZ 当日に出演見合わせ",
-      "source": "Yahoo!ニュース エンタメ",
-      "category": "エンタメ",
-      "publishedAt": "2026-12-10T03:13:34.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605694?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6605687?source=rss-「スクイーズ」巡る事故 注意喚起",
-      "title": "「スクイーズ」巡る事故 注意喚起",
-      "source": "Yahoo!ニュース 経済",
-      "category": "経済",
-      "publishedAt": "2026-12-10T03:09:07.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605687?source=rss"
-    },
-    {
-      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/10/2000003785/-「iMessage」を悪用し、相手に気付かれず端末・OS・利用状況・おおよその位置を特定する攻撃手法 欧州チームが実証",
-      "title": "「iMessage」を悪用し、相手に気付かれず端末・OS・利用状況・おおよその位置を特定する攻撃手法 欧州チームが実証",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "publishedAt": "2026-12-10T03:00:00.000Z",
-      "description": "ドイツのシュトラールズント応用科学大学などに所属する研究者らが国際セキュリティ会議「CCS ’26」で発表した「Blue Bubbles, Red Flags: Investigating Privacy Leakage in Apple iMessage」は、米Appleの標準メッセージサービス「iMessage」に...",
-      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003785/"
-    },
-    {
-      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/10/2000003903/-Rivian、Uber専用の無人ロボタクシー「D2」を2028年に投入へ 車載AIに「Claude」と「GPT-Live」",
-      "title": "Rivian、Uber専用の無人ロボタクシー「D2」を2028年に投入へ 車載AIに「Claude」と「GPT-Live」",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "publishedAt": "2026-12-10T02:58:04.000Z",
-      "description": "EVメーカーのRivianは、Uber向けの無人ロボタクシー「D2」を2028年に投入すると発表した。SUV「R2」をベースに無人運用向けに設計し、後部座席画面でのAI操作にも対応する。また、監視付きハンズフリー運転「Point to Point」の提供開始や、車載AIへの「Claude」「GPT-Live」統合も明ら...",
-      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003903/"
-    },
-    {
-      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/10/2000003901/-SaaS管理「applog」で261社分漏えい APIキーなど認証情報495件 8社の連携先で不正アクセスの可能性",
-      "title": "SaaS管理「applog」で261社分漏えい APIキーなど認証情報495件 8社の連携先で不正アクセスの可能性",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "publishedAt": "2026-12-10T02:55:51.000Z",
-      "description": "顧客企業が設定していた外部サービスとの連携情報1314件が漏えいしていた。うち495件はAPIキーやID・パスワードなどの認証情報を含んでいる。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003901/"
-    },
-    {
-      "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6605690?source=rss-スギ薬局の課長が死亡 労災認定",
-      "title": "スギ薬局の課長が死亡 労災認定",
-      "source": "Yahoo!ニュース 経済",
-      "category": "経済",
-      "publishedAt": "2026-12-10T02:54:48.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605690?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6605688?source=rss-人気YouTuberまあたそ 活動休止",
-      "title": "人気YouTuberまあたそ 活動休止",
-      "source": "Yahoo!ニュース エンタメ",
-      "category": "エンタメ",
-      "publishedAt": "2026-12-10T02:48:15.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605688?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6605685?source=rss-事故の約4割が駐車場内 注意必要",
-      "title": "事故の約4割が駐車場内 注意必要",
-      "source": "Yahoo!ニュース 国内",
-      "category": "国内",
-      "publishedAt": "2026-12-10T02:44:47.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605685?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6605681?source=rss-連合会長 立憲系の再結集に期待",
-      "title": "連合会長 立憲系の再結集に期待",
-      "source": "Yahoo!ニュース 国内",
-      "category": "国内",
-      "publishedAt": "2026-12-10T02:16:48.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605681?source=rss"
-    },
-    {
-      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/10/2000003898/-Spotify、従業員の約5％に当たる400人を削減へ 好業績の中で組織再編",
-      "title": "Spotify、従業員の約5％に当たる400人を削減へ 好業績の中で組織再編",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "publishedAt": "2026-12-10T02:11:09.000Z",
-      "description": "Spotifyは、従業員の約5％に当たる約400人の削減と経営体制の刷新を発表した。業績は好調ながら、長期戦略と日常業務の組織を分けて意思決定の迅速化を図る。オランダ拠点の閉鎖やドイツのエンジニアリング部門縮小も提案しており、一部地域では2027年にさらに約250人に影響が及ぶ可能性がある。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003898/"
-    },
-    {
-      "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6605679?source=rss-足利事件で無罪 菅家利和さん死去",
-      "title": "足利事件で無罪 菅家利和さん死去",
-      "source": "Yahoo!ニュース 国内",
-      "category": "国内",
-      "publishedAt": "2026-12-10T01:53:09.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605679?source=rss"
-    },
-    {
-      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/10/2000003887/-国税庁のサイトが停止中 「e-Taxホームページ」も",
-      "title": "国税庁のサイトが停止中 「e-Taxホームページ」も",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "publishedAt": "2026-12-10T01:49:24.000Z",
-      "description": "「ただいま、国税庁ホームページを表示することができません。しばらくお待ちください」",
-      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003887/"
-    },
-    {
-      "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6605678?source=rss-拘束記者の母「とてもショック」",
-      "title": "拘束記者の母「とてもショック」",
-      "source": "Yahoo!ニュース 国内",
-      "category": "国内",
-      "publishedAt": "2026-12-10T01:44:16.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605678?source=rss"
-    },
-    {
-      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/10/2000003894/-「シャドバWB」AIプレイ禁止 「自作AIで1位」が物議 オンライン大会は「継続可否含め検討」",
-      "title": "「シャドバWB」AIプレイ禁止 「自作AIで1位」が物議 オンライン大会は「継続可否含め検討」",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "publishedAt": "2026-12-10T01:29:08.000Z",
-      "description": "ランキングを競う対戦モード「ランクマッチ」の複数のクラスで1位を獲得したとSNSで主張するユーザーが現れ、AIの使用を認めたことなどを受け、対戦や大会での公平性を確保するため対応を決めた。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003894/"
-    },
-    {
-      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/10/2000003893/-Kodak、AI時代にマイクロフィルム復活 サイバー攻撃対策の需要受け製造再開へ",
-      "title": "Kodak、AI時代にマイクロフィルム復活 サイバー攻撃対策の需要受け製造再開へ",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "publishedAt": "2026-12-10T01:24:14.000Z",
-      "description": "Eastman Kodakは、マイクロフィルムの製造再開を発表した。サイバー攻撃やデータ損失への対策としてデジタルとアナログの併用需要が高まる中、2027年から8製品を世界展開する。所定の保存基準で500年の長期保存が可能としており、政府機関や大学、図書館などでの利用を見込む。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003893/"
-    },
-    {
-      "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6605674?source=rss-井上尚弥vs.バム 交渉決裂と報道",
-      "title": "井上尚弥vs.バム 交渉決裂と報道",
-      "source": "Yahoo!ニュース スポーツ",
-      "category": "スポーツ",
-      "publishedAt": "2026-12-10T01:10:27.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605674?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6605673?source=rss-ホンダ社長に40代 約半世紀ぶり",
-      "title": "ホンダ社長に40代 約半世紀ぶり",
-      "source": "Yahoo!ニュース 経済",
-      "category": "経済",
-      "publishedAt": "2026-12-10T00:56:25.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605673?source=rss"
-    },
-    {
-      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/10/2000003891/-NVIDIAのフアンCEO、基本給を年1ドルに減額 辞任時に約1億8900万ドル相当の株式報酬が失効",
-      "title": "NVIDIAのフアンCEO、基本給を年1ドルに減額 辞任時に約1億8900万ドル相当の株式報酬が失効",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "publishedAt": "2026-12-10T00:37:41.000Z",
-      "description": "NVIDIAは、SECへの提出書類でジェンスン・フアンCEOの基本給を年1ドルに引き下げ、2028会計年度末まで現金インセンティブや新規の株式報酬を付与しないことを明らかにした。11月の辞任に伴い約1億8900万ドル相当の未確定株式報酬が失効したほか、幹部4人への引き留め用RSU付与も決めた。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003891/"
-    },
-    {
-      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/10/2000003888/-Google、企業向け「Geminiエージェント」を日本含む世界で本格展開 AI社員「minis」も",
-      "title": "Google、企業向け「Geminiエージェント」を日本含む世界で本格展開 AI社員「minis」も",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "publishedAt": "2026-12-10T00:05:07.000Z",
-      "description": "Googleは、企業向けAIエージェント「Geminiエージェント」の世界展開と、特定業務を継続担当する「minis」のプレビュー提供を発表した。Google Workspaceの各アプリや外部サービスと連携し、AnthropicやOpenAIのモデルも選択可能になる。中小企業向けの割引や非Workspace企業向けプ...",
-      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003888/"
-    },
-    {
-      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/10/2000003890/-Google、量子コンピュータ初の商用契約をMITと締結 2028年に稼働へ",
-      "title": "Google、量子コンピュータ初の商用契約をMITと締結 2028年に稼働へ",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "publishedAt": "2026-12-10T00:02:37.000Z",
-      "description": "Googleは、MITと量子コンピュータのオンプレミス提供に関する複数年の商用契約を結んだと発表した。Google Quantum AI初の商用オンプレミス契約で、2027年に設置を始め、2028年の稼働を目指す。MITが新設する量子システム研究所に専用機を配備し、創薬や材料科学、誤り耐性技術などの研究に活用する。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003890/"
-    },
-    {
-      "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6605666?source=rss-現役ドラフト 球団去るセ6人胸中",
-      "title": "現役ドラフト 球団去るセ6人胸中",
-      "source": "Yahoo!ニュース スポーツ",
-      "category": "スポーツ",
-      "publishedAt": "2026-12-09T23:58:40.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605666?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6605665?source=rss-療養中の清原翔 メンズノンノ卒業",
-      "title": "療養中の清原翔 メンズノンノ卒業",
-      "source": "Yahoo!ニュース エンタメ",
-      "category": "エンタメ",
-      "publishedAt": "2026-12-09T23:58:09.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605665?source=rss"
-    },
-    {
-      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/10/2000003889/-ヤマダ、リフォーム顧客情報最大約100万件漏えいか 氏名や住所、図面、見積もりなど",
-      "title": "ヤマダ、リフォーム顧客情報最大約100万件漏えいか 氏名や住所、図面、見積もりなど",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "publishedAt": "2026-12-09T23:48:03.000Z",
-      "description": "持ち出された可能性があるのは、氏名、住所、電話番号、メールアドレス、リフォーム見積データ、写真、図面などリフォーム見積作成資料。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003889/"
-    },
-    {
-      "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6605663?source=rss-困窮子育て家庭 年末年始が恐怖",
-      "title": "困窮子育て家庭 年末年始が恐怖",
-      "source": "Yahoo!ニュース 国内",
-      "category": "国内",
-      "publishedAt": "2026-12-09T23:38:51.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605663?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6605657?source=rss-安保関連費「GDP比3%」の方針",
-      "title": "安保関連費「GDP比3%」の方針",
-      "source": "Yahoo!ニュース 国内",
-      "category": "国内",
-      "publishedAt": "2026-12-09T22:29:09.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605657?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6605655?source=rss-北村総一朗さん死去 妻「心に穴」",
-      "title": "北村総一朗さん死去 妻「心に穴」",
-      "source": "Yahoo!ニュース エンタメ",
-      "category": "エンタメ",
-      "publishedAt": "2026-12-09T21:50:08.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605655?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6605654?source=rss-上田綺世 公式戦4試合連続ゴール",
-      "title": "上田綺世 公式戦4試合連続ゴール",
-      "source": "Yahoo!ニュース スポーツ",
-      "category": "スポーツ",
-      "publishedAt": "2026-12-09T21:35:58.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605654?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6605653?source=rss-米FRBが0.25%利上げ 今年2回目",
-      "title": "米FRBが0.25%利上げ 今年2回目",
-      "source": "Yahoo!ニュース 経済",
-      "category": "経済",
-      "publishedAt": "2026-12-09T21:11:34.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605653?source=rss"
     },
     {
       "id": "Yahoo!ニュース IT-https://news.yahoo.co.jp/pickup/6605617?source=rss-Claudeで暗号解読手法開発 禁止",
@@ -540,15 +567,6 @@
       "url": "https://news.yahoo.co.jp/pickup/6605564?source=rss"
     },
     {
-      "id": "Yahoo!ニュース IT-https://news.yahoo.co.jp/pickup/6605537?source=rss-5秒で声盗まれ悪用 音声詐欺脅威",
-      "title": "5秒で声盗まれ悪用 音声詐欺脅威",
-      "source": "Yahoo!ニュース IT",
-      "category": "IT",
-      "publishedAt": "2026-12-08T22:45:47.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605537?source=rss"
-    },
-    {
       "id": "Yahoo!ニュース IT-https://news.yahoo.co.jp/pickup/6605526?source=rss-PASMO Androidへの移行機能停止",
       "title": "PASMO Androidへの移行機能停止",
       "source": "Yahoo!ニュース IT",
@@ -556,24 +574,6 @@
       "publishedAt": "2026-12-08T14:31:03.000Z",
       "description": "",
       "url": "https://news.yahoo.co.jp/pickup/6605526?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース IT-https://news.yahoo.co.jp/pickup/6605517?source=rss-新潟県の婚活システム 情報漏えい",
-      "title": "新潟県の婚活システム 情報漏えい",
-      "source": "Yahoo!ニュース IT",
-      "category": "IT",
-      "publishedAt": "2026-12-08T12:52:03.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605517?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース IT-https://news.yahoo.co.jp/pickup/6605504?source=rss-ご当地Suicaを3県で導入へ JR東",
-      "title": "ご当地Suicaを3県で導入へ JR東",
-      "source": "Yahoo!ニュース IT",
-      "category": "IT",
-      "publishedAt": "2026-12-08T10:36:46.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6605504?source=rss"
     }
   ]
 }
