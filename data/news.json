@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T16:53:58.894Z",
+  "updatedAt": "2026-12-16T23:52:37.636Z",
   "generatedBy": "GitHub Actions",
   "feeds": [
     {
@@ -35,6 +35,105 @@
   ],
   "errors": [],
   "items": [
+    {
+      "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6606519?source=rss-自衛官ら逮捕 傷害致死容疑も視野",
+      "title": "自衛官ら逮捕 傷害致死容疑も視野",
+      "source": "Yahoo!ニュース 国内",
+      "category": "国内",
+      "publishedAt": "2026-12-16T23:42:35.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6606519?source=rss"
+    },
+    {
+      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/17/2000004103/-忍者ツールズの「忍者ブログ」に不正アクセス、メアドや暗号化パスワード流出",
+      "title": "忍者ツールズの「忍者ブログ」に不正アクセス、メアドや暗号化パスワード流出",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "publishedAt": "2026-12-16T23:17:01.000Z",
+      "description": "ログイン用パスワードは暗号化していたが「元のパスワードを割り出されるおそれがある」とし、対象ユーザーのパスワードをリセットした。全ユーザーにパスワードの変更を呼び掛けている。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004103/"
+    },
+    {
+      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/17/2000004083/-AIは税理士事務所の仕事を奪うのか？ 業務システムを自作した税理士の答え",
+      "title": "AIは税理士事務所の仕事を奪うのか？ 業務システムを自作した税理士の答え",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "publishedAt": "2026-12-16T23:10:00.000Z",
+      "description": "プログラミング未経験の税理士がAIで記帳システムを自作し、市販の仕訳サービスの契約を縮小した。事務所は今も職員の募集を続ける。税理士事務所で人に残る仕事と、市販SaaSの行方をどう見るか、本人に聞いた。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004083/"
+    },
+    {
+      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6606513?source=rss-契約解除の河合 出演予定番組多数",
+      "title": "契約解除の河合 出演予定番組多数",
+      "source": "Yahoo!ニュース エンタメ",
+      "category": "エンタメ",
+      "publishedAt": "2026-12-16T23:08:41.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6606513?source=rss"
+    },
+    {
+      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/17/2000004099/-“真のARグラス”の実力は？ アプリ操作から原稿執筆まで「XREAL AURA」を仕事で使ってみた",
+      "title": "“真のARグラス”の実力は？ アプリ操作から原稿執筆まで「XREAL AURA」を仕事で使ってみた",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "publishedAt": "2026-12-16T23:00:00.000Z",
+      "description": "グラスと端末のセットで22万9800円。Android XRを載せた初のグラス「XREAL AURA」は、仮想空間に手を伸ばして操作できる“真のARグラス”だ。空間コンピューティングというくらいだから仕事にも使いたい。キーボードをつないで原稿執筆を試し、MacBook Proの拡張ディスプレイとしても試した。さて、どこ...",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004099/"
+    },
+    {
+      "id": "Yahoo!ニュース IT-https://news.yahoo.co.jp/pickup/6606511?source=rss-米4州司法長官ら 米中AI大手提訴",
+      "title": "米4州司法長官ら 米中AI大手提訴",
+      "source": "Yahoo!ニュース IT",
+      "category": "IT",
+      "publishedAt": "2026-12-16T22:49:39.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6606511?source=rss"
+    },
+    {
+      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/17/2000004102/-タイムズカー漏えい、サポート終了フレームワークの脆弱性を4年放置 診断「中」「Low」で後回し 個情委の指導で判明",
+      "title": "タイムズカー漏えい、サポート終了フレームワークの脆弱性を4年放置 診断「中」「Low」で後回し 個情委の指導で判明",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "publishedAt": "2026-12-16T22:41:12.000Z",
+      "description": "システムのWebサーバで利用していたフレームワークの脆弱性を悪用された。2022年ごろからこの脆弱性を把握していたが、脆弱性診断で判定が「中」や「Low」だったことや、切り替えに大規模なシステム改修が必要だったことなどから修正が行われず、不正アクセスを招いたという。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004102/"
+    },
+    {
+      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/17/2000004101/-Google、学校や保護者が検索の「AIモード」をオフ可能に FTCと10億ドルで和解",
+      "title": "Google、学校や保護者が検索の「AIモード」をオフ可能に FTCと10億ドルで和解",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "publishedAt": "2026-12-16T22:28:11.000Z",
+      "description": "Googleは、世界のK-12の学校管理者や保護者が、「AIによる概要」「AIモード」「Googleレンズ」を省いたGoogle検索を選べるようにすると発表した。米連邦取引委員会（FTC）との合意を受けた措置で、Googleは児童オンラインプライバシー保護法（COPPA）違反を巡り、過去最高の10億ドルの支払いに合意し...",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004101/"
+    },
+    {
+      "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6606509?source=rss-私的訓練 陸自隊員ら5人を逮捕",
+      "title": "私的訓練 陸自隊員ら5人を逮捕",
+      "source": "Yahoo!ニュース 国内",
+      "category": "国内",
+      "publishedAt": "2026-12-16T21:54:42.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6606509?source=rss"
+    },
+    {
+      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/17/2000004100/-Google、サイバー防御特化の「Gemini Titanium」発表 48時間で100件超の未知の脆弱性を発見",
+      "title": "Google、サイバー防御特化の「Gemini Titanium」発表 48時間で100件超の未知の脆弱性を発見",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "publishedAt": "2026-12-16T21:44:56.000Z",
+      "description": "Googleは、サイバー防御特化型AIモデル「Gemini Titanium」を発表した。脆弱性の発見や検証、修正パッチ生成に加え、マルウェア解析などにも対応する。先行テストでは48時間で100件超のゼロデイ脆弱性を発見した。悪用防止のため提供先は審査済みの組織に限定する。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004100/"
+    },
+    {
+      "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6606506?source=rss-織田翔希の決断 米国でも続々報道",
+      "title": "織田翔希の決断 米国でも続々報道",
+      "source": "Yahoo!ニュース スポーツ",
+      "category": "スポーツ",
+      "publishedAt": "2026-12-16T21:13:46.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6606506?source=rss"
+    },
     {
       "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6606505?source=rss-河合郁人と専属契約解除 STARTO",
       "title": "河合郁人と専属契約解除 STARTO",
@@ -97,15 +196,6 @@
       "publishedAt": "2026-12-16T12:37:23.000Z",
       "description": "",
       "url": "https://news.yahoo.co.jp/pickup/6606494?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6606491?source=rss-私的訓練 指導役が同意書求めたか",
-      "title": "私的訓練 指導役が同意書求めたか",
-      "source": "Yahoo!ニュース 国内",
-      "category": "国内",
-      "publishedAt": "2026-12-16T12:27:23.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6606491?source=rss"
     },
     {
       "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6606490?source=rss-情報漏えい パーク24に行政指導",
@@ -288,15 +378,6 @@
       "url": "https://news.yahoo.co.jp/pickup/6606443?source=rss"
     },
     {
-      "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6606438?source=rss-3尉死亡 防衛相の責任問題が浮上",
-      "title": "3尉死亡 防衛相の責任問題が浮上",
-      "source": "Yahoo!ニュース 国内",
-      "category": "国内",
-      "publishedAt": "2026-12-16T05:07:15.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6606438?source=rss"
-    },
-    {
       "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6606436?source=rss-マック×鬼滅 抽選販売にした理由",
       "title": "マック×鬼滅 抽選販売にした理由",
       "source": "Yahoo!ニュース 経済",
@@ -340,15 +421,6 @@
       "publishedAt": "2026-12-16T03:00:00.000Z",
       "description": "米国ニューヨークを拠点とするAIスタートアップ・The General Intelligence Company of New Yorkに所属する研究者らが発表した論文「Make no mistakes: Autonomous companies in the wild」は、AIエージェントが現実の市場で自律的に会社を...",
       "url": "https://www.itmedia.co.jp/news/article/2612/16/2000003915/"
-    },
-    {
-      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6606429?source=rss-平愛梨 夫を好きな気持ち変わらず",
-      "title": "平愛梨 夫を好きな気持ち変わらず",
-      "source": "Yahoo!ニュース エンタメ",
-      "category": "エンタメ",
-      "publishedAt": "2026-12-16T02:59:31.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6606429?source=rss"
     },
     {
       "id": "Yahoo!ニュース IT-https://news.yahoo.co.jp/pickup/6606424?source=rss-EU AIによる解雇禁止へ法案提案",
@@ -412,15 +484,6 @@
       "publishedAt": "2026-12-16T01:17:25.000Z",
       "description": "ユーザーからは「報告が遅い」といった不満や、他のサーバへの移行を検討する声が相次いでいる。",
       "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004067/"
-    },
-    {
-      "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6606410?source=rss-りくりゅう結婚 温かく見守って",
-      "title": "りくりゅう結婚 温かく見守って",
-      "source": "Yahoo!ニュース スポーツ",
-      "category": "スポーツ",
-      "publishedAt": "2026-12-16T00:53:31.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6606410?source=rss"
     },
     {
       "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/16/2000004065/-SaaS管理「ジョーシス」不正アクセス、コロプラで二次被害 認証情報悪用され社内ファイル名流出",
@@ -495,60 +558,6 @@
       "url": "https://news.yahoo.co.jp/pickup/6606344?source=rss"
     },
     {
-      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/15/2000004048/-国民・玉木氏、フロンティアAIは「人間の手に負えない」 核物質と同様の国際管理を提唱",
-      "title": "国民・玉木氏、フロンティアAIは「人間の手に負えない」 核物質と同様の国際管理を提唱",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "publishedAt": "2026-12-15T07:14:41.000Z",
-      "description": "国民民主党の玉木雄一郎代表は12月15日、フロンティアAIの開発ペースは米国や中国、ロシアでも制御する必要があるとし、AIを使ったサイバー攻撃への防御体制を党の安全保障政策の柱の1つに挙げた。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004048/"
-    },
-    {
-      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/15/2000003856/-睡眠が40分減る→フィッシングメールを踏む人が13%増 約1万人で抜き打ち実験 米研究PNAS掲載",
-      "title": "睡眠が40分減る→フィッシングメールを踏む人が13%増 約1万人で抜き打ち実験 米研究PNAS掲載",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "publishedAt": "2026-12-15T03:00:00.000Z",
-      "description": "米カリフォルニア大学アーバイン校に所属する研究者がPNASで発表した論文「Modest loss of sleep increases susceptibility to cybersecurity threats」は、わずかな睡眠不足でも、フィッシング詐欺に引っかかるリスクが高まることを、模擬フィッシングメールを使っ...",
-      "url": "https://www.itmedia.co.jp/news/article/2612/15/2000003856/"
-    },
-    {
-      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/15/2000004033/-HashiCorp、社内の開発システムとクラウドサービスへの不正アクセス検知 ユーザーに設定や監視の強化呼びかけ",
-      "title": "HashiCorp、社内の開発システムとクラウドサービスへの不正アクセス検知 ユーザーに設定や監視の強化呼びかけ",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "publishedAt": "2026-12-15T02:16:51.000Z",
-      "description": "",
-      "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004033/"
-    },
-    {
-      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/14/2000003965/-300万円でも売れる「トイレ個室の動画広告」 出稿企業なぜ増加",
-      "title": "300万円でも売れる「トイレ個室の動画広告」 出稿企業なぜ増加",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "publishedAt": "2026-12-15T01:47:10.000Z",
-      "description": "都心のオフィスビルや商業施設内のトイレの個室で流れる「広告枠」が売れている。個室内の壁に設置した小型のデジタルサイネージに広告を表示する仕組みだ。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003965/"
-    },
-    {
-      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/15/2000004030/-Google、「Gemini Live」をAIエージェントに進化 会話終了後も作業を継続、日本でも無料提供",
-      "title": "Google、「Gemini Live」をAIエージェントに進化 会話終了後も作業を継続、日本でも無料提供",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "publishedAt": "2026-12-15T01:18:52.000Z",
-      "description": "Googleは、音声対話機能「Gemini Live」の大幅アップデートを発表した。音声会話やカメラ・画面共有を通じて複数の作業を並行して依頼でき、通話終了や端末ロック後もバックグラウンドで処理を続ける。日本でもAndroidとiOS向けに無料で順次提供し、米国など4カ国では消費者向け「Geminiエージェント」も始め...",
-      "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004030/"
-    },
-    {
-      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/15/2000004028/-ANA会員サービス再開、初回はキャッシュクリア必要 不正アクセス検知で12日から停止",
-      "title": "ANA会員サービス再開、初回はキャッシュクリア必要 不正アクセス検知で12日から停止",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "publishedAt": "2026-12-14T23:54:35.000Z",
-      "description": "復旧後に初めてWebから航空券の手続きをする際は、事前にキャッシュクリアが必要。ANAアプリは、ログアウトしてから再度ログインする必要がある。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004028/"
-    },
-    {
       "id": "Yahoo!ニュース IT-https://news.yahoo.co.jp/pickup/6606281?source=rss-ハッカー協力者拘束 日本警察貢献",
       "title": "ハッカー協力者拘束 日本警察貢献",
       "source": "Yahoo!ニュース IT",
@@ -556,15 +565,6 @@
       "publishedAt": "2026-12-14T22:58:15.000Z",
       "description": "",
       "url": "https://news.yahoo.co.jp/pickup/6606281?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース IT-https://news.yahoo.co.jp/pickup/6606270?source=rss-韓国の無料国産AIサービス 詳細",
-      "title": "韓国の無料国産AIサービス 詳細",
-      "source": "Yahoo!ニュース IT",
-      "category": "IT",
-      "publishedAt": "2026-12-14T14:34:54.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6606270?source=rss"
     },
     {
       "id": "Yahoo!ニュース IT-https://news.yahoo.co.jp/pickup/6606268?source=rss-引っ越し手続きの一元化 課題も",
