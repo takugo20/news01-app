@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T12:41:09.969Z",
+  "updatedAt": "2026-12-17T19:36:42.663Z",
   "generatedBy": "GitHub Actions",
   "market": {
     "nikkei225": {
@@ -10,7 +10,7 @@
       "time": null,
       "source": "Stooq",
       "url": null,
-      "error": "fetch failed"
+      "error": "HTTP 404"
     },
     "usdJpy": {
       "label": "円/ドル為替レート",
@@ -20,19 +20,19 @@
       "time": null,
       "source": "Stooq",
       "url": null,
-      "error": "fetch failed"
+      "error": "HTTP 404"
     }
   },
   "weather": {
     "city": "宇都宮市",
     "latitude": 36.5657,
     "longitude": 139.8836,
-    "temperature": 4.1,
+    "temperature": 3.3,
     "weatherCode": 3,
-    "windSpeed": 2.2,
-    "precipitationProbability": 100,
-    "temperatureMax": 5,
-    "temperatureMin": 3.3,
+    "windSpeed": 3.3,
+    "precipitationProbability": 0,
+    "temperatureMax": 14.2,
+    "temperatureMin": 3.2,
     "source": "Open-Meteo",
     "url": "https://api.open-meteo.com/v1/forecast?latitude=36.5657&longitude=139.8836&current=temperature_2m%2Cweather_code%2Cwind_speed_10m&daily=precipitation_probability_max%2Ctemperature_2m_max%2Ctemperature_2m_min&timezone=Asia%2FTokyo&forecast_days=2",
     "error": null

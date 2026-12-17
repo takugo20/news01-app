@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T12:40:59.993Z",
+  "updatedAt": "2026-12-17T19:36:42.539Z",
   "generatedBy": "GitHub Actions",
   "feeds": [
     {
@@ -35,6 +35,42 @@
   ],
   "errors": [],
   "items": [
+    {
+      "id": "Yahoo!ニュース IT-https://news.yahoo.co.jp/pickup/6606623?source=rss-EUがTikTokに巨額制裁金3300億円",
+      "title": "EUがTikTokに巨額制裁金3300億円",
+      "source": "Yahoo!ニュース IT",
+      "category": "IT",
+      "publishedAt": "2026-12-17T14:19:07.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6606623?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6606618?source=rss-ECBが0.25%利上げ決定 今年3回目",
+      "title": "ECBが0.25%利上げ決定 今年3回目",
+      "source": "Yahoo!ニュース 経済",
+      "category": "経済",
+      "publishedAt": "2026-12-17T13:46:01.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6606618?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース IT-https://news.yahoo.co.jp/pickup/6606614?source=rss-ローソン 調理ロボ50店に拡大方針",
+      "title": "ローソン 調理ロボ50店に拡大方針",
+      "source": "Yahoo!ニュース IT",
+      "category": "IT",
+      "publishedAt": "2026-12-17T13:01:24.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6606614?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6606613?source=rss-隊員逮捕 陸幕長「重く受け止め」",
+      "title": "隊員逮捕 陸幕長「重く受け止め」",
+      "source": "Yahoo!ニュース 国内",
+      "category": "国内",
+      "publishedAt": "2026-12-17T12:44:47.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6606613?source=rss"
+    },
     {
       "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6606609?source=rss-りくりゅう 薬指に指輪つけて式典",
       "title": "りくりゅう 薬指に指輪つけて式典",
@@ -351,15 +387,6 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004125/"
     },
     {
-      "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6606540?source=rss-自衛官逮捕 防衛相「極めて深刻」",
-      "title": "自衛官逮捕 防衛相「極めて深刻」",
-      "source": "Yahoo!ニュース 国内",
-      "category": "国内",
-      "publishedAt": "2026-12-17T03:04:55.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6606540?source=rss"
-    },
-    {
       "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6606543?source=rss-日立企業CM なじみの歌声消える",
       "title": "日立企業CM なじみの歌声消える",
       "source": "Yahoo!ニュース 経済",
@@ -531,15 +558,6 @@
       "url": "https://news.yahoo.co.jp/pickup/6606468?source=rss"
     },
     {
-      "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6606460?source=rss-エーザイ 39年ぶりにトップ交代",
-      "title": "エーザイ 39年ぶりにトップ交代",
-      "source": "Yahoo!ニュース 経済",
-      "category": "経済",
-      "publishedAt": "2026-12-16T08:08:36.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6606460?source=rss"
-    },
-    {
       "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/16/2000004074/-ChatGPT Plus、AIエージェント「dot」へのメールでの仕事依頼が可能に 読み上げ音声も改善",
       "title": "ChatGPT Plus、AIエージェント「dot」へのメールでの仕事依頼が可能に 読み上げ音声も改善",
       "source": "ITmedia NEWS",
@@ -556,24 +574,6 @@
       "publishedAt": "2026-12-16T03:08:12.000Z",
       "description": "東京商工リサーチが4935社を対象に実施した調査で、2027年の年賀状を出す企業は32.6％、出さない理由は「必要性を感じないから」（54.3％）が最多だった。",
       "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004073/"
-    },
-    {
-      "id": "Yahoo!ニュース IT-https://news.yahoo.co.jp/pickup/6606424?source=rss-EU AIによる解雇禁止へ法案提案",
-      "title": "EU AIによる解雇禁止へ法案提案",
-      "source": "Yahoo!ニュース IT",
-      "category": "IT",
-      "publishedAt": "2026-12-16T02:52:25.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6606424?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース IT-https://news.yahoo.co.jp/pickup/6606344?source=rss-コーセー 顧客3千人の顔写真流出",
-      "title": "コーセー 顧客3千人の顔写真流出",
-      "source": "Yahoo!ニュース IT",
-      "category": "IT",
-      "publishedAt": "2026-12-15T08:48:50.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6606344?source=rss"
     }
   ]
 }
