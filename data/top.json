@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T17:02:51.894Z",
+  "updatedAt": "2026-12-20T21:18:01.966Z",
   "generatedBy": "GitHub Actions",
   "market": {
     "nikkei225": {
@@ -27,9 +27,9 @@
     "city": "宇都宮市",
     "latitude": 36.5657,
     "longitude": 139.8836,
-    "temperature": 0.3,
+    "temperature": 0.5,
     "weatherCode": 2,
-    "windSpeed": 8.4,
+    "windSpeed": 6.2,
     "precipitationProbability": 100,
     "temperatureMax": 6.2,
     "temperatureMin": -0.9,
