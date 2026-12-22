@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T16:33:03.084Z",
+  "updatedAt": "2026-12-22T22:51:25.208Z",
   "generatedBy": "GitHub Actions",
   "feeds": [
     {
@@ -35,6 +35,60 @@
   ],
   "errors": [],
   "items": [
+    {
+      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6607262?source=rss-神木隆之介&中井貴一13年ぶり共演",
+      "title": "神木隆之介&中井貴一13年ぶり共演",
+      "source": "Yahoo!ニュース エンタメ",
+      "category": "エンタメ",
+      "publishedAt": "2026-12-22T22:32:28.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6607262?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6607263?source=rss-上皇さま93歳に 被災者らを案ずる",
+      "title": "上皇さま93歳に 被災者らを案ずる",
+      "source": "Yahoo!ニュース 国内",
+      "category": "国内",
+      "publishedAt": "2026-12-22T22:28:10.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6607263?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6607260?source=rss-NHK番組「うたコン」来春終了へ",
+      "title": "NHK番組「うたコン」来春終了へ",
+      "source": "Yahoo!ニュース エンタメ",
+      "category": "エンタメ",
+      "publishedAt": "2026-12-22T22:19:21.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6607260?source=rss"
+    },
+    {
+      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/23/2000004317/-Anthropic、AIの自己改善への“速度制限”を試行 新モデルを14日間、能力向上研究に使わず",
+      "title": "Anthropic、AIの自己改善への“速度制限”を試行 新モデルを14日間、能力向上研究に使わず",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "publishedAt": "2026-12-22T22:01:37.000Z",
+      "description": "Anthropicは、AIの再帰的自己改善（RSI）への“速度制限”として、新モデル「Model 8」を14日間、能力向上研究に使わなかった試行結果を発表した。該当利用は約0.3％にとどまり、前モデルの約12％から大幅に減った。一方、開発減速の実効性を疑問視する報道や研究者の指摘もある。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004317/"
+    },
+    {
+      "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6607258?source=rss-S&P エヌビディアを1段階格下げ",
+      "title": "S&P エヌビディアを1段階格下げ",
+      "source": "Yahoo!ニュース 経済",
+      "category": "経済",
+      "publishedAt": "2026-12-22T21:30:50.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6607258?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6607255?source=rss-野村不動産が所得隠し 追徴課税",
+      "title": "野村不動産が所得隠し 追徴課税",
+      "source": "Yahoo!ニュース 経済",
+      "category": "経済",
+      "publishedAt": "2026-12-22T21:10:41.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6607255?source=rss"
+    },
     {
       "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6607254?source=rss-都市部の「出社回帰」進む 調査",
       "title": "都市部の「出社回帰」進む 調査",
@@ -151,15 +205,6 @@
       "publishedAt": "2026-12-22T10:46:53.000Z",
       "description": "",
       "url": "https://news.yahoo.co.jp/pickup/6607229?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6607228?source=rss-ホームドア整備加速 国交相が表明",
-      "title": "ホームドア整備加速 国交相が表明",
-      "source": "Yahoo!ニュース 国内",
-      "category": "国内",
-      "publishedAt": "2026-12-22T10:34:16.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6607228?source=rss"
     },
     {
       "id": "Yahoo!ニュース IT-https://news.yahoo.co.jp/pickup/6607216?source=rss-全番組ネット配信案 地方局の困惑",
@@ -414,15 +459,6 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004275/"
     },
     {
-      "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6607153?source=rss-マック サイドサラダなど終了へ",
-      "title": "マック サイドサラダなど終了へ",
-      "source": "Yahoo!ニュース 経済",
-      "category": "経済",
-      "publishedAt": "2026-12-22T01:48:19.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6607153?source=rss"
-    },
-    {
       "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/22/2000004274/-三菱UFJ銀も「iOS更新」呼び掛け 広告見ただけで不正プログラム感染のおそれも",
       "title": "三菱UFJ銀も「iOS更新」呼び掛け 広告見ただけで不正プログラム感染のおそれも",
       "source": "ITmedia NEWS",
@@ -477,15 +513,6 @@
       "url": "https://news.yahoo.co.jp/pickup/6607141?source=rss"
     },
     {
-      "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6607138?source=rss-ランチ代「300円未満」最多 調査",
-      "title": "ランチ代「300円未満」最多 調査",
-      "source": "Yahoo!ニュース 経済",
-      "category": "経済",
-      "publishedAt": "2026-12-22T00:05:19.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6607138?source=rss"
-    },
-    {
       "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/22/2000003975/-人を雇う代わりに“知能”を買う時代へ AIがもたらす「ノウハウの商品化」は日本企業の追い風になるか",
       "title": "人を雇う代わりに“知能”を買う時代へ AIがもたらす「ノウハウの商品化」は日本企業の追い風になるか",
       "source": "ITmedia NEWS",
@@ -511,33 +538,6 @@
       "publishedAt": "2026-12-21T23:48:55.000Z",
       "description": "OpenAIは、「OpenAI Voyager」第1弾の新AIモデル「GPT-Ada」を発表した。半導体設計やソフト開発、ロボット制御、3Dゲーム制作、物理学研究などで高い性能を示し、複数分野で「GPT-6.3 Astra」を上回る。現時点では一般公開せず、審査を通過した企業や研究機関に限定提供する。",
       "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004269/"
-    },
-    {
-      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/22/2000004266/-ファンケルのECサイトにまた不正アクセス 67万人の個人情報閲覧される",
-      "title": "ファンケルのECサイトにまた不正アクセス 67万人の個人情報閲覧される",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "publishedAt": "2026-12-21T22:51:03.000Z",
-      "description": "10月にも不正アクセスによる大規模な会員情報漏えいがあったが、今回も前回も、不正アクセスを受けた経路など詳細は開示していない。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004266/"
-    },
-    {
-      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6607119?source=rss-カズレーザー Qさま出演休止発表",
-      "title": "カズレーザー Qさま出演休止発表",
-      "source": "Yahoo!ニュース エンタメ",
-      "category": "エンタメ",
-      "publishedAt": "2026-12-21T21:13:44.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6607119?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6607115?source=rss-ちゃんみなが訴え 夫が娘連れ去り",
-      "title": "ちゃんみなが訴え 夫が娘連れ去り",
-      "source": "Yahoo!ニュース エンタメ",
-      "category": "エンタメ",
-      "publishedAt": "2026-12-21T13:47:25.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6607115?source=rss"
     },
     {
       "id": "Yahoo!ニュース IT-https://news.yahoo.co.jp/pickup/6607091?source=rss-三井住友銀 古いiOSのアプリ停止",
