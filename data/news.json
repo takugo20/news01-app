@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T13:24:56.463Z",
+  "updatedAt": "2026-12-23T20:29:09.379Z",
   "generatedBy": "GitHub Actions",
   "feeds": [
     {
@@ -36,6 +36,60 @@
   "errors": [],
   "items": [
     {
+      "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6607381?source=rss-「訓練」目撃隊員 いじめと思った",
+      "title": "「訓練」目撃隊員 いじめと思った",
+      "source": "Yahoo!ニュース 国内",
+      "category": "国内",
+      "publishedAt": "2026-12-23T14:50:53.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6607381?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース IT-https://news.yahoo.co.jp/pickup/6607379?source=rss-Apple天気予報は無許可か 気象庁",
+      "title": "Apple天気予報は無許可か 気象庁",
+      "source": "Yahoo!ニュース IT",
+      "category": "IT",
+      "publishedAt": "2026-12-23T14:17:38.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6607379?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6607378?source=rss-臨時国会 政府提出法案が全て成立",
+      "title": "臨時国会 政府提出法案が全て成立",
+      "source": "Yahoo!ニュース 国内",
+      "category": "国内",
+      "publishedAt": "2026-12-23T14:12:55.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6607378?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース IT-https://news.yahoo.co.jp/pickup/6607376?source=rss-KFC 最大1745万人分の情報流出か",
+      "title": "KFC 最大1745万人分の情報流出か",
+      "source": "Yahoo!ニュース IT",
+      "category": "IT",
+      "publishedAt": "2026-12-23T14:00:13.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6607376?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6607375?source=rss-天皇杯 横浜FCが横浜FM破り初4強",
+      "title": "天皇杯 横浜FCが横浜FM破り初4強",
+      "source": "Yahoo!ニュース スポーツ",
+      "category": "スポーツ",
+      "publishedAt": "2026-12-23T13:34:45.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6607375?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6607374?source=rss-JR西 全エリアで運賃を値上げへ",
+      "title": "JR西 全エリアで運賃を値上げへ",
+      "source": "Yahoo!ニュース 経済",
+      "category": "経済",
+      "publishedAt": "2026-12-23T13:27:05.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6607374?source=rss"
+    },
+    {
       "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6607373?source=rss-フィギュア・ザギトワが競技引退",
       "title": "フィギュア・ザギトワが競技引退",
       "source": "Yahoo!ニュース スポーツ",
@@ -61,15 +115,6 @@
       "publishedAt": "2026-12-23T12:40:20.000Z",
       "description": "",
       "url": "https://news.yahoo.co.jp/pickup/6607354?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6607370?source=rss-歪む制度 ネパールからの日本留学",
-      "title": "歪む制度 ネパールからの日本留学",
-      "source": "Yahoo!ニュース 国内",
-      "category": "国内",
-      "publishedAt": "2026-12-23T12:34:42.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6607370?source=rss"
     },
     {
       "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6607366?source=rss-3尉の「死亡通知」遅れて発出か",
@@ -115,15 +160,6 @@
       "publishedAt": "2026-12-23T10:08:54.000Z",
       "description": "",
       "url": "https://news.yahoo.co.jp/pickup/6607358?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6607350?source=rss-年末年始 一人暮らしの帰省事情",
-      "title": "年末年始 一人暮らしの帰省事情",
-      "source": "Yahoo!ニュース 国内",
-      "category": "国内",
-      "publishedAt": "2026-12-23T09:52:58.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6607350?source=rss"
     },
     {
       "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6607349?source=rss-元関脇・琴ヶ梅さん死去 63歳",
@@ -178,15 +214,6 @@
       "publishedAt": "2026-12-23T08:41:52.000Z",
       "description": "",
       "url": "https://news.yahoo.co.jp/pickup/6607342?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6607340?source=rss-岩手のテレビ2局 経営統合を発表",
-      "title": "岩手のテレビ2局 経営統合を発表",
-      "source": "Yahoo!ニュース 経済",
-      "category": "経済",
-      "publishedAt": "2026-12-23T08:29:23.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6607340?source=rss"
     },
     {
       "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6607338?source=rss-SB栗原 破格の3.1億円増で更改",
@@ -423,15 +450,6 @@
       "url": "https://news.yahoo.co.jp/pickup/6607241?source=rss"
     },
     {
-      "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6607236?source=rss-「北の富士」への改名に反響 心境",
-      "title": "「北の富士」への改名に反響 心境",
-      "source": "Yahoo!ニュース スポーツ",
-      "category": "スポーツ",
-      "publishedAt": "2026-12-22T12:11:03.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6607236?source=rss"
-    },
-    {
       "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/22/2000004308/-メルカリの出品を「Muse」へお願いできるように 価格変更も20％以内ならお任せ可能",
       "title": "メルカリの出品を「Muse」へお願いできるように 価格変更も20％以内ならお任せ可能",
       "source": "ITmedia NEWS",
@@ -448,15 +466,6 @@
       "publishedAt": "2026-12-22T11:19:40.000Z",
       "description": "",
       "url": "https://news.yahoo.co.jp/pickup/6607232?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース IT-https://news.yahoo.co.jp/pickup/6607216?source=rss-全番組ネット配信案 地方局の困惑",
-      "title": "全番組ネット配信案 地方局の困惑",
-      "source": "Yahoo!ニュース IT",
-      "category": "IT",
-      "publishedAt": "2026-12-22T10:13:08.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6607216?source=rss"
     },
     {
       "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/22/2000004303/-AIに買い物を頼む人、何を買っている？ 最多は「日用品」──“AI専用カード”の提供2週間で見えた課題も",
@@ -565,15 +574,6 @@
       "publishedAt": "2026-12-22T00:26:24.000Z",
       "description": "",
       "url": "https://news.yahoo.co.jp/pickup/6607141?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース IT-https://news.yahoo.co.jp/pickup/6607091?source=rss-三井住友銀 古いiOSのアプリ停止",
-      "title": "三井住友銀 古いiOSのアプリ停止",
-      "source": "Yahoo!ニュース IT",
-      "category": "IT",
-      "publishedAt": "2026-12-21T10:15:20.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6607091?source=rss"
     }
   ]
 }
