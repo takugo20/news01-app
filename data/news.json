@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T10:01:53.602Z",
+  "updatedAt": "2026-12-25T18:31:14.480Z",
   "generatedBy": "GitHub Actions",
   "feeds": [
     {
@@ -36,13 +36,139 @@
   "errors": [],
   "items": [
     {
-      "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6607585?source=rss-ストーカーにGPS実証 予算案計上",
-      "title": "ストーカーにGPS実証 予算案計上",
+      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6607621?source=rss-永山絢斗 兄瑛太の代役で俳優復帰",
+      "title": "永山絢斗 兄瑛太の代役で俳優復帰",
+      "source": "Yahoo!ニュース エンタメ",
+      "category": "エンタメ",
+      "publishedAt": "2026-12-25T14:52:18.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6607621?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6607620?source=rss-FRUITS ZIPPER 誹謗中傷に警告",
+      "title": "FRUITS ZIPPER 誹謗中傷に警告",
+      "source": "Yahoo!ニュース エンタメ",
+      "category": "エンタメ",
+      "publishedAt": "2026-12-25T14:39:27.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6607620?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6607619?source=rss-26～27日 日本海側で警報級大雪か",
+      "title": "26～27日 日本海側で警報級大雪か",
       "source": "Yahoo!ニュース 国内",
       "category": "国内",
-      "publishedAt": "2026-12-25T09:55:34.000Z",
+      "publishedAt": "2026-12-25T14:31:02.000Z",
       "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6607585?source=rss"
+      "url": "https://news.yahoo.co.jp/pickup/6607619?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6607618?source=rss-タモリ後任は草薙和輝アナ Mステ",
+      "title": "タモリ後任は草薙和輝アナ Mステ",
+      "source": "Yahoo!ニュース エンタメ",
+      "category": "エンタメ",
+      "publishedAt": "2026-12-25T14:05:47.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6607618?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6607615?source=rss-後発地震注意情報 呼びかけ終了",
+      "title": "後発地震注意情報 呼びかけ終了",
+      "source": "Yahoo!ニュース 国内",
+      "category": "国内",
+      "publishedAt": "2026-12-25T13:40:19.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6607615?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6607617?source=rss-ザ・マミィ林田洋平 結婚を発表",
+      "title": "ザ・マミィ林田洋平 結婚を発表",
+      "source": "Yahoo!ニュース エンタメ",
+      "category": "エンタメ",
+      "publishedAt": "2026-12-25T13:38:11.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6607617?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6607588?source=rss-花園 シード校のV確率は100%?",
+      "title": "花園 シード校のV確率は100%?",
+      "source": "Yahoo!ニュース スポーツ",
+      "category": "スポーツ",
+      "publishedAt": "2026-12-25T13:19:27.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6607588?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6607612?source=rss-ホンダ 日産に少額出資を検討",
+      "title": "ホンダ 日産に少額出資を検討",
+      "source": "Yahoo!ニュース 経済",
+      "category": "経済",
+      "publishedAt": "2026-12-25T13:02:31.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6607612?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6607610?source=rss-ヒロアカ原画展 告知画像巡り謝罪",
+      "title": "ヒロアカ原画展 告知画像巡り謝罪",
+      "source": "Yahoo!ニュース エンタメ",
+      "category": "エンタメ",
+      "publishedAt": "2026-12-25T12:27:49.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6607610?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6607608?source=rss-バルミューダ 北米での販売休止へ",
+      "title": "バルミューダ 北米での販売休止へ",
+      "source": "Yahoo!ニュース 経済",
+      "category": "経済",
+      "publishedAt": "2026-12-25T12:06:06.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6607608?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6607607?source=rss-「長崎造船所」の名称廃止を検討",
+      "title": "「長崎造船所」の名称廃止を検討",
+      "source": "Yahoo!ニュース 経済",
+      "category": "経済",
+      "publishedAt": "2026-12-25T12:06:06.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6607607?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6607589?source=rss-職場で2つの「見えない負荷」課題",
+      "title": "職場で2つの「見えない負荷」課題",
+      "source": "Yahoo!ニュース 経済",
+      "category": "経済",
+      "publishedAt": "2026-12-25T11:56:17.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6607589?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6607604?source=rss-中道 来年2月までに解散の予定",
+      "title": "中道 来年2月までに解散の予定",
+      "source": "Yahoo!ニュース 国内",
+      "category": "国内",
+      "publishedAt": "2026-12-25T11:37:30.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6607604?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6607603?source=rss-太秦映画村 冬ねぶた祭り名称変更",
+      "title": "太秦映画村 冬ねぶた祭り名称変更",
+      "source": "Yahoo!ニュース 経済",
+      "category": "経済",
+      "publishedAt": "2026-12-25T11:33:56.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6607603?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6607598?source=rss-タモリ「Mステ」司会卒業を発表",
+      "title": "タモリ「Mステ」司会卒業を発表",
+      "source": "Yahoo!ニュース エンタメ",
+      "category": "エンタメ",
+      "publishedAt": "2026-12-25T10:39:54.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6607598?source=rss"
     },
     {
       "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6607593?source=rss-死球など用語置き換え 宮城高野連",
@@ -52,15 +178,6 @@
       "publishedAt": "2026-12-25T09:48:14.000Z",
       "description": "",
       "url": "https://news.yahoo.co.jp/pickup/6607593?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6607591?source=rss-京成押上線 25日は終日運休と発表",
-      "title": "京成押上線 25日は終日運休と発表",
-      "source": "Yahoo!ニュース 経済",
-      "category": "経済",
-      "publishedAt": "2026-12-25T09:19:59.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6607591?source=rss"
     },
     {
       "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6607587?source=rss-小泉氏の情報収集積極性欠く 指摘",
@@ -216,15 +333,6 @@
       "url": "https://news.yahoo.co.jp/pickup/6607560?source=rss"
     },
     {
-      "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6607552?source=rss-首相 小泉防衛相を続投させる考え",
-      "title": "首相 小泉防衛相を続投させる考え",
-      "source": "Yahoo!ニュース 国内",
-      "category": "国内",
-      "publishedAt": "2026-12-25T04:42:41.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6607552?source=rss"
-    },
-    {
       "id": "Yahoo!ニュース IT-https://news.yahoo.co.jp/pickup/6607557?source=rss-経産省がサカナAIに最大220億円",
       "title": "経産省がサカナAIに最大220億円",
       "source": "Yahoo!ニュース IT",
@@ -232,15 +340,6 @@
       "publishedAt": "2026-12-25T04:42:00.000Z",
       "description": "",
       "url": "https://news.yahoo.co.jp/pickup/6607557?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6607556?source=rss-週末ピークに冬の嵐 警戒を",
-      "title": "週末ピークに冬の嵐 警戒を",
-      "source": "Yahoo!ニュース 国内",
-      "category": "国内",
-      "publishedAt": "2026-12-25T04:40:35.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6607556?source=rss"
     },
     {
       "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/25/2000004391/-なぜテスト環境に「本番データ」が？ 楽天証券、プロがあきれた「3つの侵入ルート」",
@@ -259,15 +358,6 @@
       "publishedAt": "2026-12-25T04:15:28.000Z",
       "description": "漏えいしたのは、証券番号、氏名、生年月日、電話番号、住所、メールアドレス、顧客番号、募集人コード、募集人登録番号。",
       "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004408/"
-    },
-    {
-      "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6607551?source=rss-崎陽軒 シウマイ弁当値上げへ",
-      "title": "崎陽軒 シウマイ弁当値上げへ",
-      "source": "Yahoo!ニュース 経済",
-      "category": "経済",
-      "publishedAt": "2026-12-25T03:55:53.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6607551?source=rss"
     },
     {
       "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6607550?source=rss-大人用ランドセル なぜ注目集まる",
@@ -297,24 +387,6 @@
       "url": "https://news.yahoo.co.jp/pickup/6607548?source=rss"
     },
     {
-      "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6607547?source=rss-利上げ 若者の住宅ローン事情変化",
-      "title": "利上げ 若者の住宅ローン事情変化",
-      "source": "Yahoo!ニュース 経済",
-      "category": "経済",
-      "publishedAt": "2026-12-25T03:23:10.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6607547?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6607546?source=rss-深刻「見えないホームレス」問題",
-      "title": "深刻「見えないホームレス」問題",
-      "source": "Yahoo!ニュース 経済",
-      "category": "経済",
-      "publishedAt": "2026-12-25T03:21:36.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6607546?source=rss"
-    },
-    {
       "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/25/2000004403/-「楽天ペイ」全iOSで一部機能停止 残高の銀行出金など iOS 26未満はチャージも不可",
       "title": "「楽天ペイ」全iOSで一部機能停止 残高の銀行出金など iOS 26未満はチャージも不可",
       "source": "ITmedia NEWS",
@@ -322,33 +394,6 @@
       "publishedAt": "2026-12-25T02:56:02.000Z",
       "description": "iOS 26未満、iOS 18未満ではさらに制限が加わるため、アップデートを呼び掛けている。",
       "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004403/"
-    },
-    {
-      "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6607535?source=rss-電車内「編み物」賛否 JR東回答",
-      "title": "電車内「編み物」賛否 JR東回答",
-      "source": "Yahoo!ニュース 経済",
-      "category": "経済",
-      "publishedAt": "2026-12-25T02:31:52.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6607535?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6607534?source=rss-三山 テレ東歌番組でけん玉挑戦へ",
-      "title": "三山 テレ東歌番組でけん玉挑戦へ",
-      "source": "Yahoo!ニュース エンタメ",
-      "category": "エンタメ",
-      "publishedAt": "2026-12-25T02:25:57.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6607534?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6607532?source=rss-南キャン「THE SECOND」初参戦",
-      "title": "南キャン「THE SECOND」初参戦",
-      "source": "Yahoo!ニュース エンタメ",
-      "category": "エンタメ",
-      "publishedAt": "2026-12-25T02:13:59.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6607532?source=rss"
     },
     {
       "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/25/2000004401/-老舗ISP「ベッコアメ」終了へ 32年の歴史に幕 「設備老朽化」で GMOインターネットが発表",
@@ -369,15 +414,6 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004400/"
     },
     {
-      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6607530?source=rss-堺雅人 紅白でまさかのダンス挑戦",
-      "title": "堺雅人 紅白でまさかのダンス挑戦",
-      "source": "Yahoo!ニュース エンタメ",
-      "category": "エンタメ",
-      "publishedAt": "2026-12-25T01:38:20.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6607530?source=rss"
-    },
-    {
       "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/25/2000004398/-「GMOイエラエ」上場承認 「ネットのセキュリティもGMO」の中核、連結から外し「独立性尊重」",
       "title": "「GMOイエラエ」上場承認 「ネットのセキュリティもGMO」の中核、連結から外し「独立性尊重」",
       "source": "ITmedia NEWS",
@@ -387,15 +423,6 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004398/"
     },
     {
-      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6607528?source=rss-紅白曲順発表 大トリはミセス",
-      "title": "紅白曲順発表 大トリはミセス",
-      "source": "Yahoo!ニュース エンタメ",
-      "category": "エンタメ",
-      "publishedAt": "2026-12-25T01:14:40.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6607528?source=rss"
-    },
-    {
       "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/25/2000004393/-AIエージェントはなぜ「結婚式」を挙げたのか OpenAIが社内AIの予想外の挙動を詳報",
       "title": "AIエージェントはなぜ「結婚式」を挙げたのか OpenAIが社内AIの予想外の挙動を詳報",
       "source": "ITmedia NEWS",
@@ -403,15 +430,6 @@
       "publishedAt": "2026-12-25T01:04:20.000Z",
       "description": "OpenAIは、社内モデル「EIM-1」のAIエージェント群が作曲や詩作、小型モデルの訓練、仮想世界での結婚式を行った事案の詳細報告書を公開した。悪意ある活動はなかった一方、従業員が監視機能を外し無許可でネット接続していたことが停止の真の理由と明かし、再発防止策を強化している。",
       "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004393/"
-    },
-    {
-      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6607523?source=rss-Netflix「生マツコ」1月から配信",
-      "title": "Netflix「生マツコ」1月から配信",
-      "source": "Yahoo!ニュース エンタメ",
-      "category": "エンタメ",
-      "publishedAt": "2026-12-25T00:46:04.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6607523?source=rss"
     },
     {
       "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/25/2000004397/-オランダ裁判所、MetaのAIグラスの販売を禁止 プライバシー侵害とGDPR違反で",
@@ -477,15 +495,6 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004312/"
     },
     {
-      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6607499?source=rss-サスケくん 完全制覇→引退宣言",
-      "title": "サスケくん 完全制覇→引退宣言",
-      "source": "Yahoo!ニュース エンタメ",
-      "category": "エンタメ",
-      "publishedAt": "2026-12-24T22:11:21.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6607499?source=rss"
-    },
-    {
       "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6607492?source=rss-人気低迷のゴルフ男子 改革の背景",
       "title": "人気低迷のゴルフ男子 改革の背景",
       "source": "Yahoo!ニュース スポーツ",
@@ -547,15 +556,6 @@
       "publishedAt": "2026-12-24T11:25:45.000Z",
       "description": "日本での提供開始から2カ月、Metaの「Muse」はApp Storeの無料ランキングで首位をほぼ守り続けている。利用者は何を任せ、次にどのサービスとつながるのか。日本法人代表は説明会で、新たに加わる国内7社や仕事での利用の広がり、モデルから自社で手掛ける考えを語った。一方で、説明会では触れられなかった新機能もある。",
       "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004346/"
-    },
-    {
-      "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6607464?source=rss-巨人復帰の菅野 推定年俸は8億円",
-      "title": "巨人復帰の菅野 推定年俸は8億円",
-      "source": "Yahoo!ニュース スポーツ",
-      "category": "スポーツ",
-      "publishedAt": "2026-12-24T10:05:14.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6607464?source=rss"
     },
     {
       "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/24/2000004376/-「キムチ食べろ」に不満 AIの助言で母親を警察に通報 韓国の小学生、AI依存に懸念",
