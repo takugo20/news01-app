@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T17:00:21.460Z",
+  "updatedAt": "2026-12-29T23:16:39.926Z",
   "generatedBy": "GitHub Actions",
   "feeds": [
     {
@@ -36,6 +36,96 @@
   "errors": [],
   "items": [
     {
+      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6608119?source=rss-モナキ仕掛け人 純烈・酒井の戦略",
+      "title": "モナキ仕掛け人 純烈・酒井の戦略",
+      "source": "Yahoo!ニュース エンタメ",
+      "category": "エンタメ",
+      "publishedAt": "2026-12-29T23:12:22.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6608119?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6608117?source=rss-米当局 ドア巡りテスラ車調査拡大",
+      "title": "米当局 ドア巡りテスラ車調査拡大",
+      "source": "Yahoo!ニュース 経済",
+      "category": "経済",
+      "publishedAt": "2026-12-29T23:07:56.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6608117?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6608118?source=rss-レコ大生放送 ハロプロ2名が欠席",
+      "title": "レコ大生放送 ハロプロ2名が欠席",
+      "source": "Yahoo!ニュース エンタメ",
+      "category": "エンタメ",
+      "publishedAt": "2026-12-29T23:02:05.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6608118?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6608115?source=rss-「カラオケ＋α」業界で進む変化",
+      "title": "「カラオケ＋α」業界で進む変化",
+      "source": "Yahoo!ニュース 経済",
+      "category": "経済",
+      "publishedAt": "2026-12-29T22:50:07.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6608115?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6608116?source=rss-路面凍結 帰省ラッシュに影響大",
+      "title": "路面凍結 帰省ラッシュに影響大",
+      "source": "Yahoo!ニュース 国内",
+      "category": "国内",
+      "publishedAt": "2026-12-29T22:46:00.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6608116?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6608113?source=rss-ブライトン三笘薫 年内復帰叶わず",
+      "title": "ブライトン三笘薫 年内復帰叶わず",
+      "source": "Yahoo!ニュース スポーツ",
+      "category": "スポーツ",
+      "publishedAt": "2026-12-29T22:37:09.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6608113?source=rss"
+    },
+    {
+      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/30/2000004477/-Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出",
+      "title": "Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "publishedAt": "2026-12-29T22:29:31.000Z",
+      "description": "Googleは、サイバー攻撃で主力AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したと発表した。攻撃者は12月24?25日に従業員の認証情報に関わる脆弱性を悪用し、独立したテスト環境に侵入した。モデルの重みの有無は不明だが、顧客データや一般サービスへの影響はないとして...",
+      "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/"
+    },
+    {
+      "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6608109?source=rss-慶大のアナリスト 楽天に入団へ",
+      "title": "慶大のアナリスト 楽天に入団へ",
+      "source": "Yahoo!ニュース スポーツ",
+      "category": "スポーツ",
+      "publishedAt": "2026-12-29T22:22:50.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6608109?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6608108?source=rss-異例 紅白で新浜レオンが本物の炎",
+      "title": "異例 紅白で新浜レオンが本物の炎",
+      "source": "Yahoo!ニュース エンタメ",
+      "category": "エンタメ",
+      "publishedAt": "2026-12-29T22:14:35.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6608108?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6608107?source=rss-今年の紅白 昔の曲が目立つ理由",
+      "title": "今年の紅白 昔の曲が目立つ理由",
+      "source": "Yahoo!ニュース エンタメ",
+      "category": "エンタメ",
+      "publishedAt": "2026-12-29T22:11:50.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6608107?source=rss"
+    },
+    {
       "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6608106?source=rss-フワちゃん再デビュー1周年で敗戦",
       "title": "フワちゃん再デビュー1周年で敗戦",
       "source": "Yahoo!ニュース スポーツ",
@@ -43,15 +133,6 @@
       "publishedAt": "2026-12-29T15:01:10.000Z",
       "description": "",
       "url": "https://news.yahoo.co.jp/pickup/6608106?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6608100?source=rss-元日は冬の嵐 道路への影響に注意",
-      "title": "元日は冬の嵐 道路への影響に注意",
-      "source": "Yahoo!ニュース 国内",
-      "category": "国内",
-      "publishedAt": "2026-12-29T13:55:16.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6608100?source=rss"
     },
     {
       "id": "Yahoo!ニュース IT-https://news.yahoo.co.jp/pickup/6608102?source=rss-小学館 約228万人分情報漏えいか",
@@ -171,15 +252,6 @@
       "url": "https://news.yahoo.co.jp/pickup/6608080?source=rss"
     },
     {
-      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6608079?source=rss-2026年 出産報告した主な芸能人",
-      "title": "2026年 出産報告した主な芸能人",
-      "source": "Yahoo!ニュース エンタメ",
-      "category": "エンタメ",
-      "publishedAt": "2026-12-29T10:43:16.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6608079?source=rss"
-    },
-    {
       "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6608077?source=rss-みずほ銀 ネットバンク年明け休止",
       "title": "みずほ銀 ネットバンク年明け休止",
       "source": "Yahoo!ニュース 経済",
@@ -189,24 +261,6 @@
       "url": "https://news.yahoo.co.jp/pickup/6608077?source=rss"
     },
     {
-      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6608075?source=rss-M!LK滅ポーズ前にせき 会場笑い",
-      "title": "M!LK滅ポーズ前にせき 会場笑い",
-      "source": "Yahoo!ニュース エンタメ",
-      "category": "エンタメ",
-      "publishedAt": "2026-12-29T10:12:49.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6608075?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6608073?source=rss-格闘技団体DEEP 佐伯繁代表死去",
-      "title": "格闘技団体DEEP 佐伯繁代表死去",
-      "source": "Yahoo!ニュース スポーツ",
-      "category": "スポーツ",
-      "publishedAt": "2026-12-29T10:01:17.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6608073?source=rss"
-    },
-    {
       "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6608074?source=rss-なぜ円安は続く 日本経済の現状",
       "title": "なぜ円安は続く 日本経済の現状",
       "source": "Yahoo!ニュース 経済",
@@ -214,15 +268,6 @@
       "publishedAt": "2026-12-29T09:52:35.000Z",
       "description": "",
       "url": "https://news.yahoo.co.jp/pickup/6608074?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6608064?source=rss-AIE国際 ロングスローで珍プレー",
-      "title": "AIE国際 ロングスローで珍プレー",
-      "source": "Yahoo!ニュース スポーツ",
-      "category": "スポーツ",
-      "publishedAt": "2026-12-29T09:22:29.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6608064?source=rss"
     },
     {
       "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6608065?source=rss-キューバ 緊張緩和重要と茂木外相",
@@ -270,33 +315,6 @@
       "url": "https://news.yahoo.co.jp/pickup/6608046?source=rss"
     },
     {
-      "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6608036?source=rss-漁獲枠上限 クロマグロ大漁も放流",
-      "title": "漁獲枠上限 クロマグロ大漁も放流",
-      "source": "Yahoo!ニュース 経済",
-      "category": "経済",
-      "publishedAt": "2026-12-29T05:34:03.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6608036?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6608031?source=rss-連合会長 賃金水準は世界に見劣り",
-      "title": "連合会長 賃金水準は世界に見劣り",
-      "source": "Yahoo!ニュース 経済",
-      "category": "経済",
-      "publishedAt": "2026-12-29T04:35:09.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6608031?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6608029?source=rss-きゃりー 紅白は「びっくり」衣装",
-      "title": "きゃりー 紅白は「びっくり」衣装",
-      "source": "Yahoo!ニュース エンタメ",
-      "category": "エンタメ",
-      "publishedAt": "2026-12-29T04:18:46.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6608029?source=rss"
-    },
-    {
       "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6608030?source=rss-ゴルフ小祝さくらと桂川有人 離婚",
       "title": "ゴルフ小祝さくらと桂川有人 離婚",
       "source": "Yahoo!ニュース スポーツ",
@@ -322,15 +340,6 @@
       "publishedAt": "2026-12-29T02:54:02.000Z",
       "description": "Anthropicは、「Claude」デスクトップアプリで事前説明なしに端末情報を収集する不正利用防止テストを終了し、関連コードを削除したバージョン20.3155.2を配信した。外部開発者の指摘を受けた措置で、対象は個人向けプラン利用者の10％未満だった。同社はコードが必要範囲を超えていたと認め、収集データの削除を進め...",
       "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/"
-    },
-    {
-      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6608019?source=rss-「KEY TO LIT」名付け親は赤西仁",
-      "title": "「KEY TO LIT」名付け親は赤西仁",
-      "source": "Yahoo!ニュース エンタメ",
-      "category": "エンタメ",
-      "publishedAt": "2026-12-29T01:56:05.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6608019?source=rss"
     },
     {
       "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6608015?source=rss-高市首相 つかの間の冬休みに入る",
@@ -565,15 +574,6 @@
       "publishedAt": "2026-12-26T00:30:00.000Z",
       "description": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。",
       "url": "https://www.itmedia.co.jp/news/article/2612/26/2000004313/"
-    },
-    {
-      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/25/2000004411/-千葉・松戸市が総合案内用の「AI市長」実証へ 市役所庁舎移転に向け案内円滑化",
-      "title": "千葉・松戸市が総合案内用の「AI市長」実証へ 市役所庁舎移転に向け案内円滑化",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "publishedAt": "2026-12-25T07:24:00.000Z",
-      "description": "千葉県松戸市は、松戸隆政市長をモデルとしたアバター「DHまつど」をキテミテマツドに設置し、2027年3月末まで15言語の外国語に対応した対話形式で来庁者の質問に答える実証実験を行う。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004411/"
     }
   ]
 }
