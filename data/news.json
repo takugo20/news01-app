@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T14:07:14.076Z",
+  "updatedAt": "2026-12-31T21:15:10.913Z",
   "generatedBy": "GitHub Actions",
   "feeds": [
     {
@@ -36,13 +36,94 @@
   "errors": [],
   "items": [
     {
-      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6608375?source=rss-ピンク・レディー全力パフォ 紅白",
-      "title": "ピンク・レディー全力パフォ 紅白",
+      "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6608392?source=rss-森保氏 シントトロイデン監督内定",
+      "title": "森保氏 シントトロイデン監督内定",
+      "source": "Yahoo!ニュース スポーツ",
+      "category": "スポーツ",
+      "publishedAt": "2026-12-31T21:07:08.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6608392?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6608391?source=rss-国内向けインプレッサ 生産終了へ",
+      "title": "国内向けインプレッサ 生産終了へ",
+      "source": "Yahoo!ニュース 経済",
+      "category": "経済",
+      "publishedAt": "2026-12-31T15:32:18.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6608391?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6608389?source=rss-首相が年頭所感 不安を希望に変え",
+      "title": "首相が年頭所感 不安を希望に変え",
+      "source": "Yahoo!ニュース 国内",
+      "category": "国内",
+      "publishedAt": "2026-12-31T15:27:35.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6608389?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6608388?source=rss-東山紀之 タレント活動を再開",
+      "title": "東山紀之 タレント活動を再開",
       "source": "Yahoo!ニュース エンタメ",
       "category": "エンタメ",
-      "publishedAt": "2026-12-31T13:56:58.000Z",
+      "publishedAt": "2026-12-31T15:20:09.000Z",
       "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6608375?source=rss"
+      "url": "https://news.yahoo.co.jp/pickup/6608388?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6608387?source=rss-紅白歌合戦 心に残ったステージは",
+      "title": "紅白歌合戦 心に残ったステージは",
+      "source": "Yahoo!ニュース エンタメ",
+      "category": "エンタメ",
+      "publishedAt": "2026-12-31T15:00:22.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6608387?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6608383?source=rss-KingGnu 演奏途中で中継打ち切り",
+      "title": "KingGnu 演奏途中で中継打ち切り",
+      "source": "Yahoo!ニュース エンタメ",
+      "category": "エンタメ",
+      "publishedAt": "2026-12-31T14:59:17.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6608383?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6608382?source=rss-総裁選 対立候補現れるかが焦点",
+      "title": "総裁選 対立候補現れるかが焦点",
+      "source": "Yahoo!ニュース 国内",
+      "category": "国内",
+      "publishedAt": "2026-12-31T14:54:54.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6608382?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6608386?source=rss-井岡が引退表明 これ以上できない",
+      "title": "井岡が引退表明 これ以上できない",
+      "source": "Yahoo!ニュース スポーツ",
+      "category": "スポーツ",
+      "publishedAt": "2026-12-31T14:45:45.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6608386?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6608376?source=rss-元日大雪予報 鉄道フライト情報",
+      "title": "元日大雪予報 鉄道フライト情報",
+      "source": "Yahoo!ニュース 経済",
+      "category": "経済",
+      "publishedAt": "2026-12-31T14:16:45.000Z",
+      "description": "最新の鉄道運行情報、フライト情報。災害による交通機関への影響を確認。",
+      "url": "https://news.yahoo.co.jp/pickup/6608376?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6608380?source=rss-吉田拓郎 テレビ「もう出ません」",
+      "title": "吉田拓郎 テレビ「もう出ません」",
+      "source": "Yahoo!ニュース エンタメ",
+      "category": "エンタメ",
+      "publishedAt": "2026-12-31T14:10:46.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6608380?source=rss"
     },
     {
       "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6608371?source=rss-秋元強真が初一本負け 試合後号泣",
@@ -52,15 +133,6 @@
       "publishedAt": "2026-12-31T13:43:49.000Z",
       "description": "",
       "url": "https://news.yahoo.co.jp/pickup/6608371?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6608374?source=rss-紅白に吉田拓郎 ANNにも同時放送",
-      "title": "紅白に吉田拓郎 ANNにも同時放送",
-      "source": "Yahoo!ニュース エンタメ",
-      "category": "エンタメ",
-      "publishedAt": "2026-12-31T13:41:19.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6608374?source=rss"
     },
     {
       "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6608372?source=rss-病院内ユニクロ 想定外のニーズも",
@@ -90,15 +162,6 @@
       "url": "https://news.yahoo.co.jp/pickup/6608364?source=rss"
     },
     {
-      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6608368?source=rss-酒井「純烈若返る」紅白で言及",
-      "title": "酒井「純烈若返る」紅白で言及",
-      "source": "Yahoo!ニュース エンタメ",
-      "category": "エンタメ",
-      "publishedAt": "2026-12-31T13:07:41.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6608368?source=rss"
-    },
-    {
       "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6608365?source=rss-俳優・及川光博 第1子誕生を報告",
       "title": "俳優・及川光博 第1子誕生を報告",
       "source": "Yahoo!ニュース エンタメ",
@@ -115,24 +178,6 @@
       "publishedAt": "2026-12-31T12:57:29.000Z",
       "description": "",
       "url": "https://news.yahoo.co.jp/pickup/6608369?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6608367?source=rss-井岡一翔が引退表明 再起戦で敗北",
-      "title": "井岡一翔が引退表明 再起戦で敗北",
-      "source": "Yahoo!ニュース スポーツ",
-      "category": "スポーツ",
-      "publishedAt": "2026-12-31T12:52:09.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6608367?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6608362?source=rss-JR西 1日は特急など計画運休発表",
-      "title": "JR西 1日は特急など計画運休発表",
-      "source": "Yahoo!ニュース 経済",
-      "category": "経済",
-      "publishedAt": "2026-12-31T12:37:11.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6608362?source=rss"
     },
     {
       "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6608360?source=rss-井岡一翔が1回TKO負け ぼう然",
@@ -171,15 +216,6 @@
       "url": "https://news.yahoo.co.jp/pickup/6608348?source=rss"
     },
     {
-      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6608344?source=rss-「紅白歌合戦」みんなの反応",
-      "title": "「紅白歌合戦」みんなの反応",
-      "source": "Yahoo!ニュース エンタメ",
-      "category": "エンタメ",
-      "publishedAt": "2026-12-31T10:47:11.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6608344?source=rss"
-    },
-    {
       "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6608338?source=rss-お年玉もらわぬ小学生増加か 背景",
       "title": "お年玉もらわぬ小学生増加か 背景",
       "source": "Yahoo!ニュース 国内",
@@ -196,15 +232,6 @@
       "publishedAt": "2026-12-31T09:34:34.000Z",
       "description": "",
       "url": "https://news.yahoo.co.jp/pickup/6608331?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6608329?source=rss-もし雪道で立ち往生したら 注意点",
-      "title": "もし雪道で立ち往生したら 注意点",
-      "source": "Yahoo!ニュース 国内",
-      "category": "国内",
-      "publishedAt": "2026-12-31T09:31:39.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6608329?source=rss"
     },
     {
       "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6608327?source=rss-巨人織田 1軍に1年同行プラン浮上",
@@ -279,24 +306,6 @@
       "url": "https://news.yahoo.co.jp/pickup/6608291?source=rss"
     },
     {
-      "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6608292?source=rss-年越しそば 物価高騰のあおりも",
-      "title": "年越しそば 物価高騰のあおりも",
-      "source": "Yahoo!ニュース 経済",
-      "category": "経済",
-      "publishedAt": "2026-12-31T04:43:55.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6608292?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6608287?source=rss-年末ジャンボ 当せん番号が決定",
-      "title": "年末ジャンボ 当せん番号が決定",
-      "source": "Yahoo!ニュース 国内",
-      "category": "国内",
-      "publishedAt": "2026-12-31T04:04:22.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6608287?source=rss"
-    },
-    {
       "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6608284?source=rss-少女雑誌の憲法付録巡り 識者見解",
       "title": "少女雑誌の憲法付録巡り 識者見解",
       "source": "Yahoo!ニュース 国内",
@@ -340,15 +349,6 @@
       "publishedAt": "2026-12-31T00:30:42.000Z",
       "description": "",
       "url": "https://news.yahoo.co.jp/pickup/6608267?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6608258?source=rss-PL学園出身 NPBに残る現役は2人",
-      "title": "PL学園出身 NPBに残る現役は2人",
-      "source": "Yahoo!ニュース スポーツ",
-      "category": "スポーツ",
-      "publishedAt": "2026-12-30T23:29:40.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6608258?source=rss"
     },
     {
       "id": "Yahoo!ニュース IT-https://news.yahoo.co.jp/pickup/6608240?source=rss-GMO攻撃 北朝鮮系の痕跡を確認",
