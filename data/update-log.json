@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2027-01-01T17:12:05.415Z",
+  "updatedAt": "2027-01-01T23:25:18.516Z",
   "newsItems": 60,
   "newsErrors": [],
   "topErrors": {
-    "nikkei225": "HTTP 404",
-    "usdJpy": "HTTP 404",
+    "nikkei225": "fetch failed",
+    "usdJpy": "fetch failed",
     "weather": null
   }
 }
