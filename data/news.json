@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T23:25:08.528Z",
+  "updatedAt": "2027-01-02T05:30:42.787Z",
   "generatedBy": "GitHub Actions",
   "feeds": [
     {
@@ -36,22 +36,139 @@
   "errors": [],
   "items": [
     {
-      "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6608510?source=rss-早大「令和の三羽ガラス」往路に",
-      "title": "早大「令和の三羽ガラス」往路に",
+      "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6608555?source=rss-東洋大の林柚杏失速 左腕動かず",
+      "title": "東洋大の林柚杏失速 左腕動かず",
       "source": "Yahoo!ニュース スポーツ",
       "category": "スポーツ",
-      "publishedAt": "2027-01-01T23:07:11.000Z",
+      "publishedAt": "2027-01-02T05:23:42.000Z",
       "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6608510?source=rss"
+      "url": "https://news.yahoo.co.jp/pickup/6608555?source=rss"
     },
     {
-      "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6608505?source=rss-第103回箱根駅伝 みんなの反応",
-      "title": "第103回箱根駅伝 みんなの反応",
+      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6608551?source=rss-綾瀬&ジェシー結婚 みんなの反応",
+      "title": "綾瀬&ジェシー結婚 みんなの反応",
+      "source": "Yahoo!ニュース エンタメ",
+      "category": "エンタメ",
+      "publishedAt": "2027-01-02T05:13:35.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6608551?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6608546?source=rss-箱根駅伝 早大が往路優勝",
+      "title": "箱根駅伝 早大が往路優勝",
       "source": "Yahoo!ニュース スポーツ",
       "category": "スポーツ",
-      "publishedAt": "2027-01-01T23:01:16.000Z",
+      "publishedAt": "2027-01-02T04:36:14.000Z",
       "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6608505?source=rss"
+      "url": "https://news.yahoo.co.jp/pickup/6608546?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6608544?source=rss-綾瀬はるか&ジェシー 結婚を発表",
+      "title": "綾瀬はるか&ジェシー 結婚を発表",
+      "source": "Yahoo!ニュース エンタメ",
+      "category": "エンタメ",
+      "publishedAt": "2027-01-02T04:12:48.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6608544?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6608542?source=rss-紅白視聴率 第2部で大台40%超え",
+      "title": "紅白視聴率 第2部で大台40%超え",
+      "source": "Yahoo!ニュース エンタメ",
+      "category": "エンタメ",
+      "publishedAt": "2027-01-02T03:50:09.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6608542?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6608540?source=rss-皇居で新年一般参賀 陛下のお言葉",
+      "title": "皇居で新年一般参賀 陛下のお言葉",
+      "source": "Yahoo!ニュース 国内",
+      "category": "国内",
+      "publishedAt": "2027-01-02T03:46:53.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6608540?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース IT-https://news.yahoo.co.jp/pickup/6608536?source=rss-iOS 27搭載機狙う攻撃キット発見",
+      "title": "iOS 27搭載機狙う攻撃キット発見",
+      "source": "Yahoo!ニュース IT",
+      "category": "IT",
+      "publishedAt": "2027-01-02T03:46:41.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6608536?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6608535?source=rss-中大・本間颯 初の3連続3区区間賞",
+      "title": "中大・本間颯 初の3連続3区区間賞",
+      "source": "Yahoo!ニュース スポーツ",
+      "category": "スポーツ",
+      "publishedAt": "2027-01-02T02:54:37.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6608535?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6608532?source=rss-俳優・徳永えり 第2子出産を報告",
+      "title": "俳優・徳永えり 第2子出産を報告",
+      "source": "Yahoo!ニュース エンタメ",
+      "category": "エンタメ",
+      "publishedAt": "2027-01-02T02:32:05.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6608532?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6608530?source=rss-失速の日大キップケメイ 救急搬送",
+      "title": "失速の日大キップケメイ 救急搬送",
+      "source": "Yahoo!ニュース スポーツ",
+      "category": "スポーツ",
+      "publishedAt": "2027-01-02T02:09:30.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6608530?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6608521?source=rss-吉沢亮「国宝」がもたらした変化",
+      "title": "吉沢亮「国宝」がもたらした変化",
+      "source": "Yahoo!ニュース エンタメ",
+      "category": "エンタメ",
+      "publishedAt": "2027-01-02T01:52:27.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6608521?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6608519?source=rss-箱根でPUMA急増 裏に青学元主将",
+      "title": "箱根でPUMA急増 裏に青学元主将",
+      "source": "Yahoo!ニュース スポーツ",
+      "category": "スポーツ",
+      "publishedAt": "2027-01-02T00:55:13.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6608519?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6608516?source=rss-箱根1区衝撃のスローペース なぜ",
+      "title": "箱根1区衝撃のスローペース なぜ",
+      "source": "Yahoo!ニュース スポーツ",
+      "category": "スポーツ",
+      "publishedAt": "2027-01-02T00:08:33.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6608516?source=rss"
+    },
+    {
+      "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6608514?source=rss-ペット用おせちに商機 紀文も参入",
+      "title": "ペット用おせちに商機 紀文も参入",
+      "source": "Yahoo!ニュース 経済",
+      "category": "経済",
+      "publishedAt": "2027-01-01T23:51:38.000Z",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6608514?source=rss"
+    },
+    {
+      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2701/02/2000004289/-プログラミングも野球も未経験、それでもAIで戦略を立案 「東大野球部」学生アナリスト組織運営の工夫",
+      "title": "プログラミングも野球も未経験、それでもAIで戦略を立案 「東大野球部」学生アナリスト組織運営の工夫",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "publishedAt": "2027-01-01T23:00:00.000Z",
+      "description": "東京六大学野球で長く最下位に甘んじている、東京大学野球部。首脳陣や選手たちとは別に、2020年からアナリスト組織を立ち上げ、AIなどを駆使しながらデータ分析や戦略の立案を行っている。2027年度のチームから新設された役職「チーフアナリスト」に就いた、3年生の榎 祥吾さんに組織運営の裏側を聞いた。",
+      "url": "https://www.itmedia.co.jp/news/article/2701/02/2000004289/"
     },
     {
       "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6608509?source=rss-3日にかけ日本海側中心に大雪警戒",
@@ -61,24 +178,6 @@
       "publishedAt": "2027-01-01T22:52:58.000Z",
       "description": "",
       "url": "https://news.yahoo.co.jp/pickup/6608509?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6608503?source=rss-第103回箱根駅伝 往路を速報",
-      "title": "第103回箱根駅伝 往路を速報",
-      "source": "Yahoo!ニュース スポーツ",
-      "category": "スポーツ",
-      "publishedAt": "2027-01-01T22:50:40.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6608503?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6608507?source=rss-箱根 応援団の撮影禁止呼びかけも",
-      "title": "箱根 応援団の撮影禁止呼びかけも",
-      "source": "Yahoo!ニュース スポーツ",
-      "category": "スポーツ",
-      "publishedAt": "2027-01-01T22:43:06.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6608507?source=rss"
     },
     {
       "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6608502?source=rss-元日スクープ減 背景に「値崩れ」",
@@ -124,15 +223,6 @@
       "publishedAt": "2027-01-01T12:41:35.000Z",
       "description": "",
       "url": "https://news.yahoo.co.jp/pickup/6608490?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6608488?source=rss-JFA会長 AFC脱退報道を強く否定",
-      "title": "JFA会長 AFC脱退報道を強く否定",
-      "source": "Yahoo!ニュース スポーツ",
-      "category": "スポーツ",
-      "publishedAt": "2027-01-01T12:26:44.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6608488?source=rss"
     },
     {
       "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6608486?source=rss-公立高の教員 5年で6000人増員へ",
@@ -189,15 +279,6 @@
       "url": "https://news.yahoo.co.jp/pickup/6608464?source=rss"
     },
     {
-      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6608462?source=rss-紅白の動画再生数 なぜILLIT1位",
-      "title": "紅白の動画再生数 なぜILLIT1位",
-      "source": "Yahoo!ニュース エンタメ",
-      "category": "エンタメ",
-      "publishedAt": "2027-01-01T08:09:33.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6608462?source=rss"
-    },
-    {
       "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6608461?source=rss-TDL 新アトラクションの仕掛けは",
       "title": "TDL 新アトラクションの仕掛けは",
       "source": "Yahoo!ニュース 経済",
@@ -205,15 +286,6 @@
       "publishedAt": "2027-01-01T08:02:05.000Z",
       "description": "",
       "url": "https://news.yahoo.co.jp/pickup/6608461?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6608455?source=rss-ジェニーハイ 再メジャーデビュー",
-      "title": "ジェニーハイ 再メジャーデビュー",
-      "source": "Yahoo!ニュース エンタメ",
-      "category": "エンタメ",
-      "publishedAt": "2027-01-01T07:16:20.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6608455?source=rss"
     },
     {
       "id": "Yahoo!ニュース IT-https://news.yahoo.co.jp/pickup/6608451?source=rss-26年の漏洩情報は前年の23倍 集計",
@@ -232,33 +304,6 @@
       "publishedAt": "2027-01-01T05:19:54.000Z",
       "description": "",
       "url": "https://news.yahoo.co.jp/pickup/6608445?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース スポーツ-https://news.yahoo.co.jp/pickup/6608446?source=rss-ニューイヤー駅伝 GMOが連覇",
-      "title": "ニューイヤー駅伝 GMOが連覇",
-      "source": "Yahoo!ニュース スポーツ",
-      "category": "スポーツ",
-      "publishedAt": "2027-01-01T05:06:53.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6608446?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6608434?source=rss-俳優・森崎ウィン 結婚を発表",
-      "title": "俳優・森崎ウィン 結婚を発表",
-      "source": "Yahoo!ニュース エンタメ",
-      "category": "エンタメ",
-      "publishedAt": "2027-01-01T03:42:16.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6608434?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6608427?source=rss-齋藤飛鳥 結婚相手は「一般の方」",
-      "title": "齋藤飛鳥 結婚相手は「一般の方」",
-      "source": "Yahoo!ニュース エンタメ",
-      "category": "エンタメ",
-      "publishedAt": "2027-01-01T02:40:09.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6608427?source=rss"
     },
     {
       "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6608423?source=rss-能登地震3年 あなたの感じたこと",
@@ -297,15 +342,6 @@
       "url": "https://news.yahoo.co.jp/pickup/6608406?source=rss"
     },
     {
-      "id": "Yahoo!ニュース エンタメ-https://news.yahoo.co.jp/pickup/6608402?source=rss-国分太一 活動再開を巡り声明",
-      "title": "国分太一 活動再開を巡り声明",
-      "source": "Yahoo!ニュース エンタメ",
-      "category": "エンタメ",
-      "publishedAt": "2026-12-31T23:11:17.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6608402?source=rss"
-    },
-    {
       "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6608400?source=rss-逮捕の陸自OB 50人をグループ化",
       "title": "逮捕の陸自OB 50人をグループ化",
       "source": "Yahoo!ニュース 国内",
@@ -322,24 +358,6 @@
       "publishedAt": "2026-12-31T22:18:27.000Z",
       "description": "",
       "url": "https://news.yahoo.co.jp/pickup/6608397?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース 国内-https://news.yahoo.co.jp/pickup/6608389?source=rss-首相が年頭所感 不安を希望に変え",
-      "title": "首相が年頭所感 不安を希望に変え",
-      "source": "Yahoo!ニュース 国内",
-      "category": "国内",
-      "publishedAt": "2026-12-31T15:27:35.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6608389?source=rss"
-    },
-    {
-      "id": "Yahoo!ニュース 経済-https://news.yahoo.co.jp/pickup/6608372?source=rss-病院内ユニクロ 想定外のニーズも",
-      "title": "病院内ユニクロ 想定外のニーズも",
-      "source": "Yahoo!ニュース 経済",
-      "category": "経済",
-      "publishedAt": "2026-12-31T13:30:56.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6608372?source=rss"
     },
     {
       "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/31/2000004461/-ChatGPT vs. Google検索──どっちで調べるのが学習効果が高い？ 8日間の実験で検証した研究",
@@ -439,15 +457,6 @@
       "publishedAt": "2026-12-30T01:00:00.000Z",
       "description": "外国語の投稿もメールも、今や日本語で読める。だが目の前の人の言葉となると、AIはまだ手を焼いている。訳文を文字で見せるAIグラスと、音声で聞かせるAIグラス。両方を試してみると、速ければいい、正確ならいいという単純な話でもなさそうだ。「DeepL Voice」が音声から音声への翻訳に踏み出した今、リアルタイム翻訳はどう...",
       "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004456/"
-    },
-    {
-      "id": "Yahoo!ニュース IT-https://news.yahoo.co.jp/pickup/6608132?source=rss-世論ゆがめる? スマホ農場の実態",
-      "title": "世論ゆがめる? スマホ農場の実態",
-      "source": "Yahoo!ニュース IT",
-      "category": "IT",
-      "publishedAt": "2026-12-30T00:38:03.000Z",
-      "description": "",
-      "url": "https://news.yahoo.co.jp/pickup/6608132?source=rss"
     },
     {
       "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/30/2000004477/-Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出",
@@ -565,15 +574,6 @@
       "publishedAt": "2026-12-27T23:29:47.000Z",
       "description": "冬休みに入ったタイミングでの停止となり、「子どもが勉強できない」と保護者を中心に困惑や不満の声が上がっている。",
       "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004450/"
-    },
-    {
-      "id": "ITmedia NEWS-https://www.itmedia.co.jp/news/article/2612/28/2000004315/-【最終話】漫画「1週間後に生成AIで恥をかく新入社員」",
-      "title": "【最終話】漫画「1週間後に生成AIで恥をかく新入社員」",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "publishedAt": "2026-12-27T23:00:00.000Z",
-      "description": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004315/"
     }
   ]
 }
